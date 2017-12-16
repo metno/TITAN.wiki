@@ -1,0 +1,5 @@
+* [TITAN](https://github.com/metno/TITAN/wiki)
+* [Data Quality Control codes](https://github.com/metno/TITAN/wiki/Data-Quality-Control-codes)
+* [Input/Output](https://github.com/metno/TITAN/wiki/Input---Output)
+* [SCT](https://github.com/metno/TITAN/wiki/SCT)
+  * [examples](https://github.com/metno/TITAN/wiki/SCT-examples)
