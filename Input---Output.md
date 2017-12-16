@@ -1,4 +1,5 @@
 IO Arguments:
+-------------
 
 * input_file. Text file with data in colums separated by ";"
   * lat,lon,elev,value (any order is accepted)
@@ -8,7 +9,8 @@ IO Arguments:
     * prid,lat,lon,elev,value,dqc,sct,rep
 
 
-Field description:
+Field description
+-----------------
 * prid. identifier of the observation provider
 * lat. latitude
 * lon. longitude
