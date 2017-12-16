@@ -1,11 +1,12 @@
-Arguments:
+IO Arguments:
 
-* input_file. 
-  * text file, colums separated by ";"
-    * names = lat,lon,elev,value (any order is accepted)
-* output_file.
-  * text file, colums separated by ";" (same number of rows as input_file)
-    * names= prid,lat,lon,elev,value,dqc,sct,rep
+* input_file. Text file with data in colums separated by ";"
+  * lat,lon,elev,value (any order is accepted)
+* (optional) in the case of more than one provider of observations, then use one file for each of them. The providers are assigned a label corresponding to its order in the list of input files: the provider of the observations in the mandatory input_file will be identified as provider, the provider of the first file specified in the "input.files" list will become provider "2" and so on)
+  * --input.files input_file_provider2 input_file_provider3 ... 
+* output_file. Text file with data in colums separated by ";" (same number of rows as input_file)
+    * prid,lat,lon,elev,value,dqc,sct,rep
+
 
 Fields:
 * prid. identifier of the observation provider
