@@ -8,7 +8,7 @@ IO Arguments:
     * prid,lat,lon,elev,value,dqc,sct,rep
 
 
-Fields:
+Field description:
 * prid. identifier of the observation provider
 * lat. latitude
 * lon. longitude
