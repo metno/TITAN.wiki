@@ -18,5 +18,5 @@ Keeplist is specified by:
 
 Observations that meet those criteria are put in the keeplist. The criteria can be specified simultaneously. Keeplist wins over blacklist, if an observation belongs to both lists.
 
-**Note that observations in the keeplist are taken into account in the buddy test and in the SCT, so they can influence the outcomes of these two test. **
+**Note that observations in the keeplist are taken into account in the buddy test and in the SCT, so they can influence the outcomes of these two test.**
 
