@@ -1,4 +1,4 @@
-usage: ./titan.R [--] [--help] [--debug] [--verbose] [--spatconv] [--laf.sct] [--dem] [--dem.fill] [--opts OPTS] [--input.files INPUT.FILES] [--debug.dir DEBUG.DIR] [--lonmin LONMIN] [--lonmax LONMAX] [--latmin LATMIN] [--latmax LATMAX] [--proj4from PROJ4FROM] [--proj4to PROJ4TO] [--zmin ZMIN] [--zmax ZMAX] [--tmin TMIN] [--tmax TMAX] [--tmin.clim TMIN.CLIM] [--tmax.clim TMAX.CLIM] [--month.clim MONTH.CLIM] [--dr.buddy DR.BUDDY] [--i.buddy I.BUDDY] [--thr.buddy THR.BUDDY] [--n.buddy N.BUDDY] [--dz.buddy DZ.BUDDY] [--dr.isol DR.ISOL] [--n.isol N.ISOL] [--grid.sct GRID.SCT] [--i.sct I.SCT] [--n.sct N.SCT] [--dz.sct DZ.SCT] [--DhorMin.sct DHORMIN.SCT] [--Dver.sct DVER.SCT] [--eps2.sct EPS2.SCT] [--thr.sct THR.SCT] [--lafmin.sct LAFMIN.SCT] [--laf.file LAF.FILE] [--proj4laf PROJ4LAF] [--dz.dem DZ.DEM] [--dem.file DEM.FILE] [--proj4dem PROJ4DEM] input output
+usage: ./titan.R [--] [--help] [--debug] [--verbose] [--spatconv] [--laf.sct] [--dem] [--dem.fill] [--opts OPTS] [--input.files INPUT.FILES] [--debug.dir DEBUG.DIR] [--lonmin LONMIN] [--lonmax LONMAX] [--latmin LATMIN] [--latmax LATMAX] [--proj4from PROJ4FROM] [--proj4to PROJ4TO] [--zmin ZMIN] [--zmax ZMAX] [--tmin TMIN] [--tmax TMAX] [--tmin.clim TMIN.CLIM] [--tmax.clim TMAX.CLIM] [--month.clim MONTH.CLIM] [--dr.buddy DR.BUDDY] [--i.buddy I.BUDDY] [--thr.buddy THR.BUDDY] [--n.buddy N.BUDDY] [--dz.buddy DZ.BUDDY] [--dr.isol DR.ISOL] [--n.isol N.ISOL] [--grid.sct GRID.SCT] [--i.sct I.SCT] [--n.sct N.SCT] [--dz.sct DZ.SCT] [--DhorMin.sct DHORMIN.SCT] [--Dver.sct DVER.SCT] [--eps2.sct EPS2.SCT] [--thr.sct THR.SCT] [--lafmin.sct LAFMIN.SCT] [--laf.file LAF.FILE] [--proj4laf PROJ4LAF] [--dz.dem DZ.DEM] [--dem.file DEM.FILE] [--proj4dem PROJ4DEM] [--blacklist.lat BLACKLIST.LAT] [--blacklist.lon BLACKLIST.LON] [--blacklist.fll BLACKLIST.FLL] [--blacklist.idx BLACKLIST.IDX] [--blacklist.fidx BLACKLIST.FIDX] [--keeplist.lat KEEPLIST.LAT] [--keeplist.lon KEEPLIST.LON] [--keeplist.fll KEEPLIST.FLL] [--keeplist.idx KEEPLIST.IDX] [--keeplist.fidx KEEPLIST.FIDX] input output
 
 titan
 
@@ -10,9 +10,7 @@ flags:
 *  -h, --help			show this help message and exit
 *  -dbg, --debug			debug mode
 *  -v, --verbose			debug mode
-*  -c, --spatconv			flag for conversion of spatial coordinates before running the data quality 
-
-checks
+*  -c, --spatconv			flag for conversion of spatial coordinates before running the data quality checks
 *  -lS, --laf.sct			use land area fraction in the OI correlation function (0-100%)
 *  -dm, --dem			check elevation against digital elevation model (dem)
 *  -df, --dem.fill			fill missing elevation with data from dem
@@ -55,3 +53,13 @@ optional arguments:
 *  -zD, --dz.dem DZ.DEM			maximum allowed deviation between observation and dem elevations [m] [default: 500]
 *  -dmf, --dem.file DEM.FILE			land area fraction file (netCDF in kilometric coordinates)
 *  -pd, --proj4dem PROJ4DEM			proj4 string for the dem [default: +proj=lcc +lat_0=63 +lon_0=15 +lat_1=63 +lat_2=63 +no_defs +R=6.371e+06]
+*  -bla, --blacklist.lat BLACKLIST.LAT			observation blacklist (latitude)
+*  -blo, --blacklist.lon BLACKLIST.LON			observation blacklist (longitude)
+*  -bfll, --blacklist.fll BLACKLIST.FLL			observation blacklist (ID provider)
+*  -bix, --blacklist.idx BLACKLIST.IDX			observation blacklist (position in input file)
+*  -bfix, --blacklist.fidx BLACKLIST.FIDX			observation blacklist (ID provider)
+*  -kla, --keeplist.lat KEEPLIST.LAT			observation keeplist (latitude)
+*  -klo, --keeplist.lon KEEPLIST.LON			observation keeplist (longitude)
+*  -kfll, --keeplist.fll KEEPLIST.FLL			observation keeplist (ID provider)
+*  -kix, --keeplist.idx KEEPLIST.IDX			observation keeplist (position in input file)
+*  -kfix, --keeplist.fidx KEEPLIST.FIDX			observation keeplist (ID provider)
