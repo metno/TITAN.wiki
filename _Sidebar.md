@@ -3,6 +3,7 @@
 * [Input/Output](https://github.com/metno/TITAN/wiki/Input---Output)
 * [Command line examples](https://github.com/metno/TITAN/wiki/command-line-examples)
 * [Special lists of observations](https://github.com/metno/TITAN/wiki/Special-lists-of-observations)
+* [Geographical setting](https://github.com/metno/TITAN/wiki/geographical-settings)
 * [Plausibility check](https://github.com/metno/TITAN/wiki/Plausibility-check)
 * [Climatological check](https://github.com/metno/TITAN/wiki/climatological-check)
 * [Buddy-check](https://github.com/metno/TITAN/wiki/buddy-check)
