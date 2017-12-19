@@ -7,6 +7,7 @@
 * 6 = observation elevation deviates too much from digital elevation model
 * 7 = isolated station
 
+Note that the tests are applied sequentially, if -for example- an observation ends up in having a dqc flag of 7 then the tests 1-6 must have classified the observation as a good one.
 
 Special flags:
 * 100 = blacklisted observation
