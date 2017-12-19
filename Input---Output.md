@@ -8,6 +8,7 @@ IO Arguments:
 * output_file. Text file with data in colums separated by ";" (same number of rows as input_file)
     * prid,lat,lon,elev,value,dqc,sct,rep
 
+Note that in order to undergo the quality control, an observation must have all the metadata. Besides, the elevation must be in a predefined range (_--zmin_,_--zmax_).
 
 Field description
 -----------------
