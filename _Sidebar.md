@@ -1,6 +1,7 @@
 * [TITAN](https://github.com/metno/TITAN/wiki/home)
 * [Data Quality Control codes](https://github.com/metno/TITAN/wiki/Data-Quality-Control-codes)
 * [Input/Output](https://github.com/metno/TITAN/wiki/Input---Output)
+* [command line examples](https://github.com/metno/TITAN/wiki/command-line-examples)
 * [Special lists of observations](https://github.com/metno/TITAN/wiki/Special-lists-of-observations)
 * [Plausibility check](https://github.com/metno/TITAN/wiki/Plausibility-check)
 * [Climatological check](https://github.com/metno/TITAN/wiki/climatological-check)
