@@ -12,5 +12,6 @@
   * [example2](https://github.com/metno/TITAN/wiki/SCT-example2)
 * [Check elevations against digital elevation model](https://github.com/metno/TITAN/wiki/check-elevations-against-digital-elevation-model)
 * [Isolated observations](https://github.com/metno/TITAN/wiki/isolated-observations)
+* [Coefficient of observation representativeness](https://github.com/metno/TITAN/wiki/Coefficient-of-observation-representativeness)
 
 
