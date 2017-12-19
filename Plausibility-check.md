@@ -1,1 +1,1 @@
-under construction
+Check if observation is within the range of physically possible values (_--tmin_ and _--tmax_)
