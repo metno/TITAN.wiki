@@ -20,8 +20,7 @@ The SCT can be written as:
 
 (_obs_ - _CVpred_ )*2 / ( _varObs_ + _varCVpred_ ) > _T^2_
 
-where the threshold _T^2_ is defiend by _--thr.sct_ .
-
+where the threshold _T^2_ is defined by _--thr.sct_ .
 
 
 References
