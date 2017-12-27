@@ -13,15 +13,15 @@ Note that in order to undergo the quality control, an observation must have all 
 Customization
 -------------
 It is possible to customize the IO by using optional command line arguments
-* --varname.lat name for the latitude variable (in/out)
-* --varname.lon name for the longitude variable (in/out) 
-* --varname.elev name for the elevation variable (in/out)
-* --varname.value name for the temperature variable (in/out)
-* --varname.opt additional optional variables to be written on the output (out)
-* --varname.prid name for the provider identifier (out)
-* --varname.dqc name for the data quality control flag (out)
-* --varname.sct name for the spatial consistency test returned value (out)
-* --varname.rep name for the coefficient of representativeness (out)
+* _--varname.lat_ name for the latitude variable (in/out)
+* _--varname.lon_ name for the longitude variable (in/out) 
+* _--varname.elev_ name for the elevation variable (in/out)
+* _--varname.value_ name for the temperature variable (in/out)
+* _--varname.opt_ additional optional variables to be written on the output (out)
+* _--varname.prid_ name for the provider identifier (out)
+* _--varname.dqc_ name for the data quality control flag (out)
+* _--varname.sct_ name for the spatial consistency test returned value (out)
+* _--varname.rep_ name for the coefficient of representativeness (out)
 
 Field description
 -----------------
