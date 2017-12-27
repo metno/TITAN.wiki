@@ -10,6 +10,19 @@ IO Arguments:
 
 Note that in order to undergo the quality control, an observation must have all the metadata. Besides, the elevation must be in a predefined range (_--zmin_,_--zmax_).
 
+Customization
+-------------
+It is possible to customize the IO by using optional command line arguments
+* --varname.lat name for the latitude variable (in/out)
+* --varname.lon name for the longitude variable (in/out) 
+* --varname.elev name for the elevation variable (in/out)
+* --varname.value name for the temperature variable (in/out)
+* --varname.opt additional optional variables to be written on the output (out)
+* --varname.prid name for the provider identifier (out)
+* --varname.dqc name for the data quality control flag (out)
+* --varname.sct name for the spatial consistency test returned value (out)
+* --varname.rep name for the coefficient of representativeness (out)
+
 Field description
 -----------------
 * prid. identifier of the observation provider
