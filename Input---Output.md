@@ -12,7 +12,9 @@ Note that in order to undergo the quality control, an observation must have all 
 
 Customization
 -------------
+
 It is possible to customize the IO by using optional command line arguments
+
 * _--varname.lat_ name for the latitude variable (in/out)
 * _--varname.lon_ name for the longitude variable (in/out) 
 * _--varname.elev_ name for the elevation variable (in/out)
@@ -22,6 +24,8 @@ It is possible to customize the IO by using optional command line arguments
 * _--varname.dqc_ name for the data quality control flag (out)
 * _--varname.sct_ name for the spatial consistency test returned value (out)
 * _--varname.rep_ name for the coefficient of representativeness (out)
+
+**Note** the order of the columns in the output file is the same as the order of the columns in the input file. The columns: _prid_, _dqc_, _sct_ and _rep_ are added after the other columns in the output file.
 
 Field description
 -----------------
