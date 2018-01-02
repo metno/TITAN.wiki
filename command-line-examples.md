@@ -16,4 +16,4 @@
   ./titan.R test/TA_2017072112.txt test/dqc_2017072112.txt --spatconv -v --thrpos.sct 12 --thrneg.sct 5
   ```
 
-if observed minus Cross-Validation (CV) prediction is positive, then the threshold 12 will be used, otherwise (i.e. observation minus CVprediction negative) use the threshold 5.
+  if observed minus Cross-Validation (CV) prediction is positive, then the threshold 12 will be used, otherwise (i.e. observation minus CVprediction negative) use the threshold 5.
