@@ -17,3 +17,9 @@
   ```
 
   if observed minus Cross-Validation (CV) prediction is positive, then the threshold 12 will be used, otherwise (i.e. observation minus CVprediction negative) use the threshold 5.
+
+* the provider ids can be specified by the user:
+  ```
+  ./titan.R test/TA_2017072112.txt test/dqc_2017072112.txt --spatconv -v --thrpos.sct 12 --thrneg.sct 5 --prid 6
+  ```
+  in this case the provider identifier will be set to 6 and not to 1 (as the default)
