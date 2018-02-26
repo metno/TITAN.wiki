@@ -12,3 +12,9 @@ Note that the tests are applied sequentially, if -for example- an observation en
 Special flags:
 * 100 = blacklisted observation
 * 200 = keeplisted observation (changed only by missing metadata or plausibility test)
+  * the following tests are allowed to change the flag of an observation in the keeplist:
+    * missing metadata
+    * plausibility test failed
+
+    keep-listed observations are used -when needed- in all the other tests (SCT, buddy-check,...) but they cannot be flagged as suspect observations, even if they fail the test
+
