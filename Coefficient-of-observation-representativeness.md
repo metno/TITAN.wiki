@@ -1,4 +1,4 @@
-The Optimal Interpolation formulation we refer to is the one presented in the papers by Uboldi et al. (2008) and Lussana et al. (2010) and the concept of observation representativeness is strictly linked to the representativeness (or representativity) error (Lussana et al., 2010). In spatial interpolation, often the representativeness error is the most significant component of the observation error.
+The Optimal Interpolation formulation we refer to is the one presented in the papers by Uboldi et al. (2008) and Lussana et al. (2010) and the concept of observation representativeness is strictly linked to the representativeness (or representativity) error (Lussana et al., 2010). In spatial interpolation, the representativeness error is often the most significant component of the observation error.
 
 The coefficient of representativeness for the j-th observation is indicated as _coRep(j)_ and it combines the direct estimate of the representativeness error obtained from the OI diagnostics with the prior assumptions about the reliability of the different subnetworks composing the observing system. 
 The estimation of _coRep(j)_ is a two-step process. 
