@@ -23,3 +23,5 @@
   ./titan.R test/TA_2017072112.txt test/dqc_2017072112.txt --spatconv -v --thrpos.sct 12 --thrneg.sct 5 --prid 6
   ```
   in this case the provider identifier will be set to 6 and not to 1 (as the default)
+
+* **coefficient of the observation representativeness** [**TODO**]
