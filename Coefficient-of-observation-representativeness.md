@@ -17,7 +17,7 @@ The innovation (i.e., _Obs(j)_ - _Background(j)_) does not depend on the analysi
 Usually the analysis would lie somewhere between the observed and the background values and the closer the analysis would be to the observed value the smaller would become the contribution of the _j_ observation to _varObs_.
 At representative station sites, the analysis should always be close to the observation.
 On the other hand, where the representativeness of the station is poor, then the analysis will tend to stay closer to the background value. 
-Consider the case of a station _i_ located in a dense station area and suppose station _i_ is observing a value rather different from its neighbors, both the analysis and the background at location _i_ will stay closer to the areal average observed value, which is different from _Obs(i)_, and _coRep(i)_ will be significantly higher than 1.
+Consider the case of a station _i_ located in a dense station area and suppose station _i_ is observing a value rather different from its neighbors, both the analysis and the background at location _i_ will stay closer to the areal average observed value, which is different from _Obs(i)_, thus _coRep(i)_ will be significantly higher than 1.
 
 [**NOT FINISHED YET**]
 
