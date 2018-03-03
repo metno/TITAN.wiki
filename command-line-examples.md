@@ -1,16 +1,17 @@
-* run a test case for July, do 3 buddy-check iterations and 3 sct iterations (verbose mode):
+* **standard** run a test case for July, do 3 buddy-check iterations and 3 sct iterations (verbose mode):
 
   ```
   ./titan.R test/TA_2017072112.txt test/dqc_2017072112.txt --spatconv --month.clim 7 --i.sct 3 --i.buddy 3 -v
   ```
 
-* run a test case using geographical information (digital elevation model and land area fraction) with:
+* **geographical information** run a test case using geographical information (digital elevation model and land area fraction) with:
 
   ```
   ./titan.R test/TA_2017121222.txt test/dqc_2017121222.txt -c --month.clim 12 -iS 3 -iB 3 -v --dem --dem.file /lustre/storeB/project/metkl/klinogrid/geoinfo/meps_gmted2010_1km_topo_topdown.nc --dem.fill --laf.sct --laf.file /lustre/storeB/project/metkl/klinogrid/geoinfo/meps_gmted2010_1km_laf_topdown.nc
   ```
+  note that the files with the geographical information are not provided in the repository.
 
-* run a test case using asymmetrical SCT thresholds with:
+* **asymmetrical SCT thresholds** run a test case using asymmetrical SCT thresholds with:
 
   ```
   ./titan.R test/TA_2017072112.txt test/dqc_2017072112.txt --spatconv -v --thrpos.sct 12 --thrneg.sct 5
@@ -18,10 +19,20 @@
 
   if observed minus Cross-Validation (CV) prediction is positive, then the threshold 12 will be used, otherwise (i.e. observation minus CVprediction negative) use the threshold 5.
 
-* the provider ids can be specified by the user:
+* **customized provider ids** the provider ids can be specified by the user:
   ```
   ./titan.R test/TA_2017072112.txt test/dqc_2017072112.txt --spatconv -v --thrpos.sct 12 --thrneg.sct 5 --prid 6
   ```
   in this case the provider identifier will be set to 6 and not to 1 (as the default)
 
-* **coefficient of the observation representativeness** [**TODO**]
+* **[coefficient of the observation representativeness](https://github.com/metno/TITAN/wiki/Coefficient-of-observation-representativeness)**
+  ```
+  ./titan.R test/TA_2017072112.txt test/dqc_2017072112.txt --input.files test/TA_2017072112.txt --spatconv -v --thrpos.sct 12 --thrneg.sct 5 --prid 6 11 --min.corep 0.5 1 --mean.corep 1 1.5 --max.corep 2 2
+  ```
+
+  in this example, the same input file is used twice to simulate the case of two observation providers and the identifier 6 is assigned to the first provider, while the identifier 11 is assigned to the second.
+  The first provider (prid 6) will be assigned a set of coefficient of observation representativeness between 0.5 and 2, centered on the value of 1.
+  The observations provided (prid 11) by the second provider are considered to be less representative of our truth, as a consequence we will assign to these observation higher coefficients in the interval of valued delimited by 1 and 2 and centered on 1.5.
+   Note that it is possible to specify asymmetrical intervals, as in the case of provider 6.
+
+
