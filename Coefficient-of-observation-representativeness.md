@@ -1,6 +1,11 @@
 The Optimal Interpolation formulation we refer to is the one presented in the papers by Uboldi et al. (2008) and Lussana et al. (2010) and the concept of observation representativeness is strictly linked to the representativeness (or representativity) error (Lussana et al., 2010). In spatial interpolation, the representativeness error is often the most significant component of the observation error.
 
-The coefficient of representativeness for the j-th observation is indicated as _coRep(j)_ and it combines the direct estimate of the representativeness error obtained from the OI diagnostics with the prior assumptions about the reliability of the different sub-networks (or observation providers) building up the observing system. 
+The coefficient of representativeness for the j-th observation is indicated as _coRep(j)_ and it combines the direct estimate of the representativeness error obtained from the OI diagnostics with the prior assumptions about the reliability of the different sub-networks (or observation providers) building up the observing system.
+The coefficient of observation representativeness is a strictly positive number.
+A value of _coRep(j)_ equal to 1 means that the _j_ th observation representativeness is in line with the average observation representativeness of the whole set of observations.
+A value of _coRep(j)_ less than 1 indicates that the _j_ th observation is a more accurate and precise representation of the truth (at the spatial scale studied) than the average observation representativeness.
+On the other hand, a value of _coRep(j)_ greater than 1 indicates that the _j_ th observation is a less accurate and precise representation of the truth (at the spatial scale studied) than the average observation representativeness.
+
 The estimation of _coRep(j)_ is a two-step process. 
 In the first step, the _coRep(j)_ estimate from the OI a-posteriori diagnostic is obtained. However, this estimate is not robust because it is based on just one particular observation time so it is possible to have weird values in it. 
 In the second step, the _coRep(j)_ value previously obtained is constrained within a range of reasonable values provided by the user, such as: _min.corep_, _mean.corep_ and _max.corep_. 
