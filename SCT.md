@@ -1,7 +1,7 @@
 Spatial Consistency Test (SCT) as described by Lussana et al. (2010).
-The SCT tests the likelihood of an observation given the values in the neighbouring stations and can be regarded as a sophisticated buddy-check.
-The test may be executed in a loop (_--i.sct_).
-The SCT is performed in a sub-domain (see [Geographical settings](https://github.com/metno/TITAN/wiki/geographical-settings) ).
+The SCT tests the likelihood of an observation given the values observed by the neighboring stations and it can be regarded as a sophisticated buddy-check.
+The test could be executed in a loop (_--i.sct_).
+The SCT could be performed independently over several sub-domains (see [Geographical settings](https://github.com/metno/TITAN/wiki/geographical-settings) ).
 
 A reference vertical profile of temperature is estimated by using the observations in the sub-domain. The temperature profile described by Frei (2014) is fitted to the observed values, provided that the number of observations is greater than _--n.sct_ and that the difference between the 95-percentile and the 5-percentile must be greater than _--dz.sct_. If those two conditions are not satisfied, then a linear temperature profile is fitted to the observations (by assuming a linear vertical profile of temperature with a lapse rate of -0.0065 degC/m as defined in the ICAO international standard atmosphere).
 
