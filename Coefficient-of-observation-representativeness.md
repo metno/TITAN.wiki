@@ -4,7 +4,7 @@ The coefficient of representativeness for the j-th observation is indicated as _
 The estimation of _coRep(j)_ is a two-step process. 
 In the first step, the _coRep(j)_ estimate from the OI a-posteriori diagnostic is obtained. However, this estimate is not robust because it is based on just one particular observation time so it is possible to have weird values in it. 
 In the second step, the _coRep(j)_ value previously obtained is constrained within a range of reasonable values provided by the user, such as: _min.corep_, _mean.corep_ and _max.corep_. 
-Note that the values of three parameters are dependent on the sub-network, such that the user can introduce its prior assumptions about the provider reliability.
+Note that the values of three parameters are dependent on the sub-network, such that the user can introduce its prior assumptions about the reliability associated to the different observation providers.
 
 Example of usage are provided [here](https://github.com/metno/TITAN/wiki/command-line-examples). [**TODO**]
 
@@ -30,7 +30,18 @@ At representative station sites, the analysis should always be close to the obse
 On the other hand, where the representativeness of the station is poor, then the analysis tends to stay closer to the background value. 
 Consider the case of a station _i_ located in a dense station area and suppose station _i_ is observing a value rather different from its neighbors, both the analysis and the background at location _i_ will stay closer to the areal average observed value, which is different from _Obs(i)_, thus _coRep(i)_ will be significantly higher than 1.
 
-**Second step** [**NOT FINISHED YET**]
+**Second step** Consider the set of all _coRep_ values (i.e., no distinction between providers), the empirical cumulative distribution is estimated and the percentile associated to each observation is computed.
+All percentiles greater than 75% get the value of 75% and all percentiles smaller than 25% get the value of 25%.
+In this way, each observation is associated to an index that is a sort of adjusted-Percentile that cut off the distribution tails.
+For each observation provider, the user is allowed to specify the boundaries of the _coRep_ range of values (_min.corep_ and _max.corep_) and the mean _coRep_ value (_mean.corep_). The set of _coRep_ values is then constrained into the specified range of values according to the previously obtained adjusted-percentiles as:
+
+If _Adjusted-Percentile of coRep(j)_ is less than 50%, then:
+
+_coRep(j)_ = _min.corep_ + (_mean.corep_ - _min.corep_) * (_Adjusted-Percentile of coRep(j)_ - 25%) / (50% - 25%)
+
+If _Adjusted-Percentile of coRep(j)_ is greater than 50%, then:
+
+_coRep(j)_ = _mean.corep_ + (_max.corep_ - _mean.corep_) * (_Adjusted-Percentile of coRep(j)_ - 50%) / (75% - 50%)
 
 
 References
