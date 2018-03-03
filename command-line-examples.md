@@ -27,12 +27,12 @@
 
 * **[coefficient of the observation representativeness](https://github.com/metno/TITAN/wiki/Coefficient-of-observation-representativeness)**
   ```
-  ./titan.R test/TA_2017072112.txt test/dqc_2017072112.txt --input.files test/TA_2017072112.txt --spatconv -v --thrpos.sct 12 --thrneg.sct 5 --prid 6 11 --min.corep 0.5 1 --mean.corep 1 1.5 --max.corep 2 2
+  ./titan.R test/TA_2017072112.txt test/dqc_2017072112.txt --input.files test/TA_2017072112.txt --spatconv -v --thrpos.sct 12 --thrneg.sct 5 --prid 6 11 --min.corep 0.9 1 --mean.corep 1 1.1 --max.corep 1.3 1.3
   ```
 
   in this example, the same input file is used twice to simulate the case of two observation providers and the identifier 6 is assigned to the first provider, while the identifier 11 is assigned to the second.
-  The first provider (prid 6) will be assigned a set of coefficient of observation representativeness between 0.5 and 2, centered on the value of 1.
-  The observations provided (prid 11) by the second provider are considered to be less representative of our truth, as a consequence we will assign to these observation higher coefficients in the interval of valued delimited by 1 and 2 and centered on 1.5.
+  The first provider (prid 6) will be assigned a set of coefficient of observation representativeness between 0.9 and 1.3, centered on the value of 1.
+  The observations provided (prid 11) by the second provider are considered to be less representative of our truth, as a consequence we will assign to these observation higher coefficients in the interval of valued delimited by 1 and 1.3 and centered on 1.1.
    Note that: (i) it is possible to specify asymmetrical intervals, as in the case of provider 6; (ii) those observations that do not undergo the SCT will not have a value assigned (i.e., rep=NA).
 
 
