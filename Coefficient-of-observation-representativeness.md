@@ -11,7 +11,7 @@ In the first step, the _coRep(j)_ estimate from the OI a-posteriori diagnostic i
 In the second step, the _coRep(j)_ value previously obtained is constrained within a range of reasonable values provided by the user, such as: _min.corep_, _mean.corep_ and _max.corep_. 
 Note that the values of three parameters are dependent on the sub-network, such that the user can introduce its prior assumptions about the reliability associated to the different observation providers.
 
-Example of usage are provided [here](https://github.com/metno/TITAN/wiki/command-line-examples). [**TODO**]
+Example of usage are provided [here](https://github.com/metno/TITAN/wiki/command-line-examples).
 
 Two-step estimation of _coRep(j)_
 -----------------------------------
