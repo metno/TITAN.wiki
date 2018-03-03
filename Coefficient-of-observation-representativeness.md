@@ -48,6 +48,7 @@ If _Adjusted-Percentile of coRep(j)_ is greater than 50%, then:
 
 _coRep(j)_ = _mean.corep_ + (_max.corep_ - _mean.corep_) * (_Adjusted-Percentile of coRep(j)_ - 50%) / (75% - 50%)
 
+Note that half of the observations will be assigned the _coRep_ values of the two extremes _min.corep_ and _max.corep_.
 
 References
 ----------
