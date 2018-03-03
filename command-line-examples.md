@@ -33,6 +33,6 @@
   in this example, the same input file is used twice to simulate the case of two observation providers and the identifier 6 is assigned to the first provider, while the identifier 11 is assigned to the second.
   The first provider (prid 6) will be assigned a set of coefficient of observation representativeness between 0.5 and 2, centered on the value of 1.
   The observations provided (prid 11) by the second provider are considered to be less representative of our truth, as a consequence we will assign to these observation higher coefficients in the interval of valued delimited by 1 and 2 and centered on 1.5.
-   Note that it is possible to specify asymmetrical intervals, as in the case of provider 6.
+   Note that: (i) it is possible to specify asymmetrical intervals, as in the case of provider 6; (ii) those observations that do not undergo the SCT will not have a value assigned (i.e., rep=NA).
 
 
