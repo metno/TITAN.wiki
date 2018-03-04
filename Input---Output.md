@@ -1,10 +1,9 @@
 IO Arguments:
 -------------
 
-* input_file. Text file with data in colums separated by ";"
+* **input_file** Text file with data in columns separated by ";"
   * lat,lon,elev,value (any order is accepted)
-* (optional) in the case of more than one provider of observations, then use one file for each of them. The providers are assigned a label corresponding to its order in the list of input files: the provider of the observations in the mandatory input_file will be identified as provider, the provider of the first file specified in the "input.files" list will become provider "2" and so on)
-  * --input.files input_file_provider2 input_file_provider3 ... 
+* _optional_ **--input.files** input_file_provider2 input_file_provider3 ...  in the case of more than one provider of observations, then use one file for each of them. By default, the providers are labelled according to the order of the input files: the observation provider of the mandatory input_file will be identified as provider 1, the provider of the first file specified in the "input.files" list will become provider "2" and so on. It is possible to specify the labels the providers will get through the option **--prid** (see the examples [here](https://github.com/metno/TITAN/wiki/command-line-examples)).
 * output_file. Text file with data in colums separated by ";" (same number of rows as input_file)
     * prid,lat,lon,elev,value,dqc,sct,rep
 
