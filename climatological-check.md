@@ -2,3 +2,7 @@ check if the observation is within the range of climatological values.
 The climatological thresholds for the quality control are defined on a monthly basis.
 
 The climatological check is optional, it is performed only if the optional argument _--month.clim_ is passed by the user. The default thresholds _--tmin.clim_ and _--tmax.clim_ are set for Scandinavia.
+
+The observations in the keeplist are not tested.
+
+_--doit.clim_ can be used to specify whether the observations belonging to a particular provider are tested (_--doit.clim 1_) or not (_--doit.clim 0_).
