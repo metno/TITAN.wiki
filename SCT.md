@@ -29,6 +29,8 @@ Analogously to _--thr.sct_, both _--thrpos.sct_ and _--thrneg.sct_ can be specif
 
 _--doit.sct_ can be used to specify whether the observations belonging to a particular provider are: used AND tested (_--doit.sct 1_); used AND not tested (_--doit.sct 2_); or not used AND not tested (_--doit.sct 0_). By default, if _--doit.sct_  is not specified then all the observations will be tested.
 
+_--thr.sct_ and _--eps2.sct_ should be specified. If not, a warning is displayed and they are set to the default values of _--thr.sct 16_ and  _--eps2.sct 0.5_ .
+
 Examples can be found [here](https://github.com/metno/TITAN/wiki/command-line-examples).
 
 References
