@@ -1,1 +1,3 @@
-under construction
+check the elevation of the stations providing the observed values against a digital elevation model. If the 
+
+_--doit.sct_ can be used to specify whether the observations belonging to a particular provider are: used AND tested (_--doit.sct 1_); used AND not tested (_--doit.sct 2_); or not used AND not tested (_--doit.sct 0_). By default, if _--doit.sct_  is not specified then all the observations will be tested.
