@@ -43,6 +43,14 @@
   
   In this example, the same input file is used twice to simulate the case of two observation providers. The SCT uses two different thresholds _T^2_ , a value of _T^2=16_ is used for provider 1 and a value for _T^2=21_ for provider 2. The OI that is at the core of the SCT is also using two different value for the _eps2_ (i.e.,  ratio of observation error variance to background error variance), which means that the observations coming from the first provider are considered to be twice as much reliable that the ones coming from the second provider AND the observations of the second provider are assumed to be as reliable as the large scale background (_eps2_ equals to 1). As a result, the analysis will tend to stay closer to the observations of the first provider and they will be less likely flagged as suspect observations.
 
+* **[SCT](https://github.com/metno/TITAN/wiki/SCT) for more than one observation provider**
+ 
+  ```
+  ./titan.R test/TA_2017121222.txt test/dqc_2017121222.txt --input.files test/TA_2017121222.txt -c --month.clim 12 -iS 3 -iB 3 -v --dem --dem.file /lustre/storeB/project/metkl/klinogrid/geoinfo/meps_gmted2010_1km_topo_topdown.nc --dem.fill --laf.sct --laf.file /lustre/storeB/project/metkl/klinogrid/geoinfo/meps_gmted2010_1km_laf_topdown.nc --thr.sct 16 21 --eps2.sct 0.5 1 --doit.sct 1 2
+  ```
+  
+  same command line as the previous example, except that in this example the option --doit.sct 1 2 is specified. This modifies the behaviour of the test in the sense that the observation from the second provider are used in the test but not tested themselves (i.e., they cannot be flagged as suspects).
+
 * **[coefficient of the observation representativeness](https://github.com/metno/TITAN/wiki/Coefficient-of-observation-representativeness)**
   ```
   ./titan.R test/TA_2017072112.txt test/dqc_2017072112.txt --input.files test/TA_2017072112.txt --spatconv -v --thrpos.sct 12 --thrneg.sct 5 --prid 6 11 --min.corep 0.9 1 --mean.corep 1 1.1 --max.corep 1.3 1.3
