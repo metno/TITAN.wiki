@@ -5,4 +5,4 @@ The climatological check is optional, it is performed only if the optional argum
 
 The observations in the keeplist are not tested.
 
-_--doit.clim_ can be used to specify whether the observations belonging to a particular provider are tested (_--doit.clim 1_) or not (_--doit.clim 0_).
+_--doit.clim_ can be used to specify whether the observations belonging to a particular provider are tested (_--doit.clim 1_) or not (_--doit.clim 0_). By default, if _--doit.clim_ is not specified then all the observations will be tested.
