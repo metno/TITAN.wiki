@@ -49,7 +49,7 @@
   ./titan.R test/TA_2017121222.txt test/dqc_2017121222.txt --input.files test/TA_2017121222.txt -c --month.clim 12 -iS 3 -iB 3 -v --dem --dem.file /lustre/storeB/project/metkl/klinogrid/geoinfo/meps_gmted2010_1km_topo_topdown.nc --dem.fill --laf.sct --laf.file /lustre/storeB/project/metkl/klinogrid/geoinfo/meps_gmted2010_1km_laf_topdown.nc --thr.sct 16 21 --eps2.sct 0.5 1 --doit.sct 1 2
   ```
   
-  same command line as the previous example, except that in this example the option --doit.sct 1 2 is specified. This modifies the behaviour of the test in the sense that the observation from the second provider are used in the test but not tested themselves (i.e., they cannot be flagged as suspects).
+  same command line as the previous example, except that in this example the option --doit.sct 1 2 is specified. This modifies the behaviour of the test in the sense that the observations from the second provider are used in the test but not tested themselves (i.e., they cannot be flagged as suspects).
 
 * **[coefficient of the observation representativeness](https://github.com/metno/TITAN/wiki/Coefficient-of-observation-representativeness)**
   ```
