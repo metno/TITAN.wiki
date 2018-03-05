@@ -27,6 +27,8 @@ where the threshold _T^2_ is defined by _--thr.sct_ and it can be specified as a
 In addition, it is possible to specify asymmetrical thresholds for the SCT: _--thrpos.sct_ values will be used when the CVresidual (i.e., _obs_ - _CVpred_) is positive; _--thrneg.sct_ when the CVresidual is negative. 
 Analogously to _--thr.sct_, both _--thrpos.sct_ and _--thrneg.sct_ can be specified either as a single global value or as a vector of provider-dependent thresholds.
 
+_--doit.sct_ can be used to specify whether the observations belonging to a particular provider are: used AND tested (_--doit.sct 1_); used AND not tested (_--doit.sct 2_); or not used AND not tested (_--doit.sct 0_). By default, if _--doit.sct_  is not specified then all the observations will be tested.
+
 References
 ----------
 
