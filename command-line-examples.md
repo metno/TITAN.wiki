@@ -4,7 +4,7 @@
   ./titan.R test/TA_2017072112.txt test/dqc_2017072112.txt --spatconv --month.clim 7 --i.sct 3 --i.buddy 3 -v --thr.sct 16 --eps2.sct 0.5
   ```
 
-  Note that thr.sct and eps2.sct must be specified.
+  Note that thr.sct and eps2.sct should be specified. If not, a warning is displayed and they are set to the default values of _--thr.sct 16_ and  _--eps2.sct 0.5_ (as in this example)
 
 * **customize the standard run** use the --doit.clim option to skip the climatological test:
 
