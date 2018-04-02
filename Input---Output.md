@@ -26,6 +26,8 @@ It is possible to customize the IO by using optional command line arguments
 
 **Note** the order of the columns in the output file is the same as the order of the columns in the input file. The columns: _prid_, _dqc_, _sct_ and _rep_ are added after the other columns in the output file.
 
+The separator used in the input file can be specified with _--separator_ , while the separator to use in the output file can be specified by _--separator.out_ .
+
 Field description
 -----------------
 * prid. identifier of the observation provider
