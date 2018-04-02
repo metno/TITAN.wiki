@@ -1,5 +1,5 @@
 Check if observation is within the range of physically possible values (_--vmin_ and _--vmax_).
-The values specified through _--vmin_ and _--vmax_ must be the absolute values of the thresholds. The sign of the two thresholds is specified with _vminsign_ and _vmaxsign_ , where: 0 indicates a positive value; 1 indicates a negative values. The default is 0.
+The values specified through _--vmin_ and _--vmax_ must be the absolute values of the thresholds. The sign of the two thresholds is specified with _--vminsign_ and _--vmaxsign_ , where: 0 indicates a positive value; 1 indicates a negative values. The defaults are 0 for both _--vminsign_ and _--vmaxsign_.
 
 Note that _--tmin_ and _--tmax_ are supported, though their use is deprecated, for compatibility with version previous that 1.0.0-beta.
 
