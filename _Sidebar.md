@@ -7,6 +7,7 @@
 * [Plausibility check](https://github.com/metno/TITAN/wiki/Plausibility-check)
 * [Climatological check](https://github.com/metno/TITAN/wiki/climatological-check)
 * [Buddy-check](https://github.com/metno/TITAN/wiki/buddy-check)
+* [STEVE](https://github.com/metno/TITAN/wiki/buddy-check)
 * [SCT](https://github.com/metno/TITAN/wiki/SCT)
   * [example1](https://github.com/metno/TITAN/wiki/SCT-example1)
   * [example2](https://github.com/metno/TITAN/wiki/SCT-example2)
