@@ -1,5 +1,5 @@
 Data Quality Control of in-situ observations.
-TITAN has been tested for: temperature, total precipitation.
+TITAN has been tested or it is currently under test for: temperature, total precipitation and relative humidity.
 
 Several tests are applied sequentially to detect those observations that are most likely affected by: gross measurement errors, large systematic errors and large representativeness errors.
 * An observation affected by _gross measurement error_ does not contain any information on the true atmospheric state.
