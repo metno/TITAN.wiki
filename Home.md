@@ -1,8 +1,10 @@
-Data Quality Control of temperature observations.
+Data Quality Control of in-situ observations.
+TITAN has been tested for: temperature, total precipitation.
+
 Several tests are applied sequentially to detect those observations that are most likely affected by: gross measurement errors, large systematic errors and large representativeness errors.
-An observation affected by _gross measurement errors_ does not contain any information on the true temperature.
-An observation affected by _large systematic errors_ contains information about the real temperature but it cannot be trusted as a correct observation.
-An observation is said to have a _large representativeness error_ if it is difficult to recover its value by using the observations in the surroundings. In this last case, the observation is significantly influenced by local atmospheric phenomena taking place at spatial scales that are smaller than the average distance between the observation and the neighbouring ones.
+* An observation affected by _gross measurement error_ does not contain any information on the true atmospheric state.
+* An observation affected by _large systematic error_ contains inaccurate information about the true atmospheric state, such that it cannot be trusted as a correct observation.
+* An observation is said to have a _large representativeness error_ if its value cannot be accurately predicted by using the neighbouring observations. The observation is significantly influenced by local atmospheric conditions, where _local_ meant having spatial scales smaller than the average distance between the observation and its neighbours.
 
 
 
