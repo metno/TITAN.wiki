@@ -16,17 +16,23 @@ _--doit.buddy_ can be used to specify whether the observations belonging to a pa
 
 Example with Total Precipitation (RR)
 -------------------------------------
+
 run the test:
 
 ```
-./titan.R test/RR1_privateObs_2017011104.txt ~/scratch/dqc.txt -c -v --debug --debug.dir /home/cristianl/scratch --dem --dem.file /home/cristianl/data/geoinfo/seNorge2_dem_UTM33.nc --thr.buddy 2 --dz.buddy 1500
+./poseidon.R test/privateObs_2017011104.txt test/dqc.txt -c -v --debug --debug.dir /home/cristianl/scratch --dem --dem.file /home/cristianl/data/geoinfo/seNorge2_dem_UTM33.nc --thr.buddy 2 --dz.buddy 1500
 ```
 
-The next Figure shows the scatterplot of the mean values over a box of 6km-by-6km centred on each observation location versus the observed values. The red dots mark suspect observations. All the values are transformed using a Box-Cox transformation (by default, lambda=0.5):
+Scatterplot of mean value in a box of 6km-by-6km (centred on each observation) versus observed value (red dots mark suspect observations), all the values are transformed using a Box-Cox transformation (lambda=0.5):
 
 ![FigO1](https://github.com/metno/TITAN/wiki/figs/poseidon_buddy_mean.png)
 
-In the next Figure, the scatterplot of the standard deviations over a box of 6km-by-6km centred on each observation location versus the observed value is shown. The red dots mark suspect observations.
+Scatterplot of standard deviation in a box of 6km-by-6km (centred on each observation) versus observed value (red dots mark suspect observations)
 
 ![FigO2](https://github.com/metno/TITAN/wiki/figs/poseidon_buddy_sd.png)
 
+Observations of precipitation in Western Norway: triangles mark the suspect observations; dots are the not suspect ones. The black triangle is the area surrounding the suspect observation in Figure 2 (zoom of Figure 1) considered for the buddy-check.
+
+![FigO3](https://github.com/metno/TITAN/wiki/figs/poseidon_buddy_00111.png)
+
+![FigO4](https://github.com/metno/TITAN/wiki/figs/poseidon_buddy_00111_zoom.png)
