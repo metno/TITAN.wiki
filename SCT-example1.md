@@ -4,7 +4,7 @@ Example for the Oslo-fjord region in December (2017/12/12 22:00 UTC). Observatio
 
 The vertical profile of temperature as estimated by the 1st iteration is (elevation versus temperature, red dots mark the observations flagged as suspect ones):
 
-![FigO1](https://github.com/metno/TITAN/blob/master/figs/titan_sctvert_it_01_subd00266.png)
+![FigO1](https://github.com/metno/TITAN/wiki/figs/titan_sctvert_it_01_subd00266.png)
 
 The vertical profile of temperature as estimated by the 2nd iteration is (elevation versus temperature, red dots mark the observations flagged as suspect ones):
 
