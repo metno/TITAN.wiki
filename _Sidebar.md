@@ -2,6 +2,7 @@
 * [Data Quality Control codes](https://github.com/metno/TITAN/wiki/Data-Quality-Control-codes)
 * [Input/Output](https://github.com/metno/TITAN/wiki/Input---Output)
 * [Command line examples](https://github.com/metno/TITAN/wiki/command-line-examples)
+  * [Precipitation](https://github.com/metno/TITAN/wiki/precip)
 * [Blacklist and Keeplist](https://github.com/metno/TITAN/wiki/Special-lists-of-observations)
 * [Geographical setting](https://github.com/metno/TITAN/wiki/geographical-settings)
 * [Plausibility check](https://github.com/metno/TITAN/wiki/Plausibility-check)
