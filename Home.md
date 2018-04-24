@@ -6,6 +6,8 @@ Several tests are applied sequentially to detect those observations that are mos
 * An observation affected by _large systematic error_ contains inaccurate information about the true atmospheric state, such that it cannot be trusted as a correct observation.
 * An observation is said to have a _large representativeness error_ if its value cannot be accurately predicted by using the neighbouring observations. The observation is significantly influenced by local atmospheric conditions, where _local_ meant having spatial scales smaller than the average distance between the observation and its neighbours.
 
+Each test gets its own data quality code that is assigned to those observations considered as suspect ones by the test.
+The strategy we follow is to provide the observations into several files, each of them containing observations from a different provider. The test parameters are then specified for each observation provider.
 
 
 Command line
