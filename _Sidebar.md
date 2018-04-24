@@ -21,5 +21,6 @@
 * [Check elevations against digital elevation model](https://github.com/metno/TITAN/wiki/check-elevations-against-digital-elevation-model)
 * [Isolated observations](https://github.com/metno/TITAN/wiki/isolated-observations)
 * [Coefficient of observation representativeness](https://github.com/metno/TITAN/wiki/Coefficient-of-observation-representativeness)
+* [Radar-derived precipitation as output](https://github.com/metno/TITAN/wiki/radar-precipitation-as-output)
 
 
