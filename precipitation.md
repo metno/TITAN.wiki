@@ -1,3 +1,7 @@
+The strategy normally used is based on the specification of a deterministic first-guess field (e.g., radar-derived precipitation) and an ensemble of first-guess fields (e.g., numerical weather prediction output).
+The plausibility test is adapted for precipitation.
+The STEVE is used. The SCT is adapted for precipitation.
+
 ***Precipitation and radar-derived precipitation on the same file***
 
   ```
