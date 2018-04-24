@@ -4,7 +4,7 @@
 * [Command line examples](https://github.com/metno/TITAN/wiki/command-line-examples)
   * [Temperature](https://github.com/metno/TITAN/wiki/temperature)
   * [Precipitation](https://github.com/metno/TITAN/wiki/precipitation)
-  * [Relative humidity](https://github.com/metno/TITAN/wiki/temperature)
+  * [Relative humidity](https://github.com/metno/TITAN/wiki/relative_humidity)
 * [Blacklist and Keeplist](https://github.com/metno/TITAN/wiki/Special-lists-of-observations)
 * [Geographical setting](https://github.com/metno/TITAN/wiki/geographical-settings)
 * [Plausibility check](https://github.com/metno/TITAN/wiki/Plausibility-check)
