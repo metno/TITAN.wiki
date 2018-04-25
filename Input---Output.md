@@ -28,6 +28,11 @@ It is possible to customize the IO by using optional command line arguments
 
 The separator used in the input file can be specified with _--separator_ , while the separator to use in the output file can be specified by _--separator.out_ .
 
+The number of decimal digits for several parameters in the output file can be specified by using the command-line parameters:
+* _--latlon.dig.out_ for the latitude and longitude.
+* _--elev.dig.out_ for the elevation
+*  _--value.dig.out_ for the observations
+
 Field description
 -----------------
 * prid. identifier of the observation provider
