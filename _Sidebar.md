@@ -1,6 +1,7 @@
 * [TITAN](https://github.com/metno/TITAN/wiki/home)
 * [Data Quality Control codes](https://github.com/metno/TITAN/wiki/Data-Quality-Control-codes)
 * [Input/Output](https://github.com/metno/TITAN/wiki/Input---Output)
+* [Read netCDF files](https://github.com/metno/TITAN/wiki/Read_netCDF_files)
 * [Command line examples](https://github.com/metno/TITAN/wiki/command-line-examples)
   * [Temperature](https://github.com/metno/TITAN/wiki/temperature)
   * [Precipitation](https://github.com/metno/TITAN/wiki/precipitation)
