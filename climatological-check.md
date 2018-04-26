@@ -7,5 +7,3 @@ The signs of the two thresholds are specified with _--vminsign.clim_ and _--vmax
 Note that _--tmin.clim_ and _--tmax.clim_ are supported for compatibility with previous versions (before 1.0.0-beta), though their use is deprecated.
 
 The observations in the keeplist are not tested.
-
-_--doit.clim_ can be used to specify whether the observations belonging to a particular provider are tested (_--doit.clim 1_) or not (_--doit.clim 0_). By default, if _--doit.clim_ is not specified then all the observations will be tested.
