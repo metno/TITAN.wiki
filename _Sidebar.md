@@ -9,6 +9,7 @@
   * [Relative humidity](https://github.com/metno/TITAN/wiki/relative_humidity)
 * [Blacklist and Keeplist](https://github.com/metno/TITAN/wiki/Special-lists-of-observations)
 * [Geographical setting](https://github.com/metno/TITAN/wiki/geographical-settings)
+* [Precipitation and temperature cross-check](https://github.com/metno/TITAN/wiki/cross-chek_Precip_Temp)
 * [Plausibility check](https://github.com/metno/TITAN/wiki/Plausibility-check)
 * [Climatological check](https://github.com/metno/TITAN/wiki/climatological-check)
 * [Buddy-check](https://github.com/metno/TITAN/wiki/buddy-check)
