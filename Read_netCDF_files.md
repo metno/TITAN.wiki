@@ -25,7 +25,9 @@ fg.proj4_att
 * _--fg.dimnames_ (character vector) with the names of variable dimensions
 * _--fg.tpos_ (numeric) position of the time dimension in the vector fg.dimnames
 * _--fg.etpos_ (numeric) position of the "ensemble member" dimension in the vector fg.dimnames (note that the example refers to the deterministic fielst-guess field but it could be read from an ensemble of fields)
-* _--fg.t_ (character) timestamp identifying the field to read from the netCDF file (format "YYYYMMDDHH00")
+* timestamp identifying the field to read from the netCDF file (format "YYYYMMDDHH00"). It could be specified in one of those two ways (presented in order of priority they get):
+  1. _--timestamp_ (character) valid for all the netCDF files
+  1. _--fg.t_ (character) valid only for the first-guess deterministic
 * _--fg.e_ (numeric) ensemble member to read from the netCDF file
 * _--fg.topdown_ (flag) turn the field upside-down. Sometimes useful.
 
