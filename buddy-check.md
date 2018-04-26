@@ -12,8 +12,6 @@ In the case of precipitation, the observed values are transformed with a Box-Cox
 
 The observation is flagged as suspect if the (absolute value of the) difference between _obs_ and _avg_ normalized by the standard deviation in the square-box is greater than a predefined threshold _--thr.buddy_. 
 
-_--doit.buddy_ can be used to specify whether the observations belonging to a particular provider are: used AND tested (_--doit.buddy 1_); used AND not tested (_--doit.buddy 2_); or not used AND not tested (_--doit.buddy 0_). By default, if _--doit.buddy_ is not specified then all the observations will be tested.
-
 Example with Total Precipitation (RR)
 -------------------------------------
 
