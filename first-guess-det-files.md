@@ -15,6 +15,7 @@ Note that not all the combinations are possible or implemented yet.
 | radar | no | yes | no | no |
 | surfex_T | yes | no | yes | yes |
 
+NOTE: the meps file we are referring to are of the type [meps_allmembers_extracted_2_5km_latest.nc](http://thredds.met.no/thredds/catalog/meps25files/catalog.html)
 
 _--fg.type radar_, Radar-derived precipitation
 ----------------------------------------------
