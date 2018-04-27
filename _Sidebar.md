@@ -1,7 +1,7 @@
 * [TITAN](https://github.com/metno/TITAN/wiki/home)
 * [Data Quality Control codes](https://github.com/metno/TITAN/wiki/Data-Quality-Control-codes)
 * [Observation Input/Output](https://github.com/metno/TITAN/wiki/Input---Output)
-* [Gridded field as input]
+* [Gridded field as input](https://github.com/metno/TITAN/wiki/Read_files)
   * [Read netCDF files](https://github.com/metno/TITAN/wiki/Read_netCDF_files)
   * [first-guess, deterministic](https://github.com/metno/TITAN/wiki/first-guess-det-files)
   * [first-guess, ensemble](https://github.com/metno/TITAN/wiki/first-guess-ens-files)
