@@ -1,10 +1,10 @@
 IO Arguments:
 -------------
 
-* **input_file** Text file with data in columns separated by ";"
+* **input_file** (mandatory command line argument) Text file with data in columns separated by ";"
   * lat,lon,elev,value (any order is accepted)
 * _optional_ **--input.files** input_file_provider2 input_file_provider3 ...  in the case of more than one provider of observations, then use one file for each of them. By default, the providers are labelled according to the order of the input files: the observation provider of the mandatory input_file will be identified as provider 1, the provider of the first file specified in the "input.files" list will become provider "2" and so on. It is possible to specify the labels the providers will get through the option **--prid** (see the examples [here](https://github.com/metno/TITAN/wiki/command-line-examples)).
-* output_file. Text file with data in colums separated by ";" (same number of rows as input_file)
+* **output_file** (mandatory command line argument). Text file with data in colums separated by ";" (same number of rows as input_file)
     * prid,lat,lon,elev,value,dqc,sct,rep
 
 Note that in order to undergo the quality control, an observation must have all the metadata. Besides, the elevation must be in a predefined range (_--zmin_,_--zmax_).
@@ -33,8 +33,22 @@ The number of decimal digits for several parameters in the output file can be sp
 * _--elev.dig.out_ for the elevation
 *  _--value.dig.out_ for the observations
 
-Field description
------------------
+Adjust the input data: add offsets and/or rescale
+-------------------------------------------------
+
+The observations can be adjusted by the user so to match the units of the first-guess fields. 
+This might be useful if relative humidity is observed in the range 0-100% while the first-guess fields are in the range 0-1, for example.
+
+The command line arguments to use are: _--input.offset_ , _--input.negoffset_ (offset sign) , _--input.cfact_ and _--input.negcfact_ (factor sign) . These arguments are numeric vectors as a different value can be specified for each observation provider.
+
+The adjustment is:
+
+```
+adjusted_observation = offset * (-1)^sign(offset) + observation * correction_factor* (-1)^sign(correction_factor)
+```
+
+Abbreviations
+-------------
 * prid. identifier of the observation provider
 * lat. latitude
 * lon. longitude
