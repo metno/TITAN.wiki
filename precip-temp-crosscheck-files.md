@@ -7,5 +7,6 @@ However, in this case the command-line arguments start with _--t2m..._ for the t
 The specification of all the command-line arguments can be a tedious operation, there is a shortcut if you are using meps netCDF files.
 * use the command-line argument _--ccrrt.filesetup meps_
 * use the command-line argument _--ccrrt.filemeps your_filename.nc_
+
 TITAN assumes you are using a meps file, the netCDF parameters will be set accordingly and both the temperature and the digital elevation model (actually, the surface geopotential) will be read from "your_filename.nc".
 NOTE: the meps file we are referring to are of the type [meps_allmembers_extracted_2_5km_latest.nc](http://thredds.met.no/thredds/catalog/meps25files/catalog.html)
