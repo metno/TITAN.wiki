@@ -39,12 +39,13 @@ Adjust the input data: add offsets and/or rescale
 The observations can be adjusted by the user so to match the units of the first-guess fields. 
 This might be useful if relative humidity is observed in the range 0-100% while the first-guess fields are in the range 0-1, for example.
 
-The command line arguments to use are: _--input.offset_ , _--input.negoffset_ (offset sign) , _--input.cfact_ and _--input.negcfact_ (factor sign) . These arguments are numeric vectors as a different value can be specified for each observation provider.
+The command line arguments to use are: _--input.offset_ , _--input.negoffset_ (offset sign) , _--input.cfact_ (correction factor) and _--input.negcfact_ (factor sign) . These arguments are numeric vectors as a different value can be specified for each observation provider.
 
 The adjustment is:
 
 ```
-adjusted_observation = offset * (-1)^sign(offset) + observation * correction_factor* (-1)^sign(correction_factor)
+adjusted_observation = observation * correction_factor* (-1)^sign(correction_factor) + 
+                       offset * (-1)^sign(offset)
 ```
 
 Abbreviations
