@@ -32,8 +32,11 @@ fg.proj4_att
 * _--fg.topdown_ (flag) turn the field upside-down. Sometimes useful.
 
 Optional arguments:
-* Adjust the field to the program needs
-  * adjusted(out) = offset * (-1)^sign(offset) + out * correction_factor* (-1)^sign(correction_factor). Where: offset = _--fg.offset_ , sign(offset) = _--fg.negoffset_ , correction_factor= _--fg.cfact_ and sign(correction_factor) = _--fg.negcfact_ . neg... = 0 for positive OR neg...=1 for negative . The need for the neg... command line arguments is probably a bug in the arg_parser I'm using or a misunderstanding of how it works.
+* Adjust the field (if needed)
+  ```
+  adjusted(out) = offset * (-1)^sign(offset) + out * correction_factor* (-1)^sign(correction_factor)
+  ``` 
+  Where: offset = _--fg.offset_ , sign(offset) = _--fg.negoffset_ , correction_factor= _--fg.cfact_ and sign(correction_factor) = _--fg.negcfact_ . neg... = 0 for positive OR neg...=1 for negative . The need for the neg... command line arguments is probably a bug in the arg_parser I'm using or a misunderstanding of how it works.
 * Precipitation-specific command line arguments:
   * _--fg.acc_ (flag) indicates that the variale in the netCDF file is an accumulated value, then the field for the timestep under consideration is obtained as the difference between two consecutive fields: the one corresponding to the specified time minus the one right before that.
 * Temperature-specific notes:
