@@ -1,18 +1,20 @@
-First-guess check
-=================
+First-guess check, deterministic version
+========================================
+The first-guess checks in-situ observations against a single gridded field that is usually the output of a deterministic numerical model.
 
-Two different types of predefined first-guess are available:
-* meps
-* radar
-The type _radar_ does make sense for precipitation only.
+Read the first guess field from a netCDF file as described [here](https://github.com/metno/TITAN/wiki/first-guess-det-files).
 
-_--fg.type radar_, Radar-derived precipitation
-----------------------------------------------
-The radar-derived precipitation is used as reference for data quality control, though with some special measures.
+Extract the first-guess values at station locations by using a bilinear interpolation.
 
-First, the radar data are quality checked:
-* plausibility check. Check if values lie in the range of allowed values. Min=0 mm/h; Max=300 mm/h
-* check for small and isolated clumps (patches) of connected cells with precipitation greater than a predefined threshold
-  * threshold 0 mm/h. remove all the clumps made of less than 100 cells
-  * threshold 1 mm/h. remove all the clumps made of less than 50 cells
-* remove outliers. For each gridpoint, compute the average and standard deviation considering a square-box neighborhood of 51 x 51 cells (i.e., 25 cells on the right and 25 cells on the left). If the radar value at a gridpoint deviates from the average value more than 5 time the standard deviation, then radar gridpoint is not considered for subsequent elaborations.
+
+Two possible ways to do it:
+
+1. symmetric check (threshold for deviations _--thr.fg_ ) . An observation is flagged as "suspect" if:
+  ```
+  abs( observation - first_guess ) > threshold
+  ```
+
+2. asymmetric check ( threshold for positive deviations _--thrpos.fg_ ; threshold for negative deviations _--thrneg.fg_ ). An observation is flagged as "suspect" if:
+  ```
+  (observation - first_guess) > positive_deviation_threshold  OR  (first_guess - observations) > negative_deviation_threshold 
+  ```
