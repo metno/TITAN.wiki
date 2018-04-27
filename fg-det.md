@@ -4,7 +4,7 @@ The first-guess checks in-situ observations against a single gridded field that 
 
 Read the first guess field from a netCDF file as described [here](https://github.com/metno/TITAN/wiki/first-guess-det-files).
 
-Extract the first-guess values at station locations by using a bilinear interpolation.
+Extract the first-guess values at station locations by using a bilinear interpolation. Note that temperature is adjusted for elevation differences between the station elevation and the digital elevation model.
 
 
 Two possible ways to do it:
