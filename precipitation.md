@@ -21,6 +21,7 @@ test/kdvh_Norway_nowmo_met_2018032607.txt,test/smhi_Sweden_2018032607.txt
   ```
 
 * Daily precipitation
+
   ```
-./titan.R ~/data/titan_day/netatmo_06to06_20180430.txt ~/data/out.txt -v --variable RR --input.files ~/data/titan_day/kdvh_Norway_nowmo_nomet_20180430.txt,~/data/titan_day/kdvh_Norway_nowmo_met_20180430.txt,~/data/titan_day/kdvh_Norway_wmo_20180430.txt,~/data/titan_day/fmi_Finland_wmo_20180430.txt,~/data/titan_day/fmi_Finland_nowmo_20180430.txt,~/data/titan_day/smhi_Sweden_06to06_20180430.txt --t2m.t 201804300000 --wind.t 201804300600 --varname.elev z,z,z,z,z,z,z --varname.value RR,RR,RR,RR,RR,RR,RR --prid 9,1,2,6,4,8,5 --config.file test/config_test_RR.R --ccrrt.tmin 2,2,-100,-100,-100,2,-100
+  ./titan.R ~/data/titan_day/netatmo_06to06_20180430.txt ~/data/out.txt -v --variable RR --input.files ~/data/titan_day/kdvh_Norway_nowmo_nomet_20180430.txt,~/data/titan_day/kdvh_Norway_nowmo_met_20180430.txt,~/data/titan_day/kdvh_Norway_wmo_20180430.txt,~/data/titan_day/fmi_Finland_wmo_20180430.txt,~/data/titan_day/fmi_Finland_nowmo_20180430.txt,~/data/titan_day/smhi_Sweden_06to06_20180430.txt --t2m.t 201804300000 --wind.t 201804300600 --varname.elev z,z,z,z,z,z,z --varname.value RR,RR,RR,RR,RR,RR,RR --prid 9,1,2,6,4,8,5 --config.file test/config_test_RR.R --ccrrt.tmin 2,2,-100,-100,-100,2,-100
   ```
