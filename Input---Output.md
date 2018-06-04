@@ -2,8 +2,8 @@ IO Arguments:
 -------------
 
 * **input_file** (mandatory command line argument) Text file with data in columns separated by ";"
-  * lat,lon,elev,value (any order is accepted)
-* _optional_ **--input.files** input_file_provider2 input_file_provider3 ...  in the case of more than one provider of observations, then use one file for each of them. By default, the providers are labelled according to the order of the input files: the observation provider of the mandatory input_file will be identified as provider 1, the provider of the first file specified in the "input.files" list will become provider "2" and so on. It is possible to specify the labels the providers will get through the option **--prid** (see the examples [here](https://github.com/metno/TITAN/wiki/command-line-examples)).
+  * lat,lon,elev,value (any order is accepted). Note that the order of the columns in the output file is the same as it is in this input file.
+* _optional_ **--input.files** input_file_provider2 input_file_provider3 ...  in the case of more than one provider of observations, then use one file for each of them. By default, the providers are labeled according to the order of the input files: the observation provider of the mandatory input_file will be identified as provider 1, the provider of the first file specified in the "input.files" list will become provider "2" and so on. It is possible to specify the labels the providers will get through the option **--prid** (see the examples [here](https://github.com/metno/TITAN/wiki/command-line-examples)).
 * **output_file** (mandatory command line argument). Text file with data in colums separated by ";" (same number of rows as input_file)
     * prid,lat,lon,elev,value,dqc,sct,rep
 
@@ -24,7 +24,8 @@ It is possible to customize the IO by using optional command line arguments
 * _--varname.sct_ name for the spatial consistency test returned value (out)
 * _--varname.rep_ name for the coefficient of representativeness (out)
 
-**Note** the order of the columns in the output file is the same as the order of the columns in the input file. The columns: _prid_, _dqc_, _sct_ and _rep_ are added after the other columns in the output file.
+**Note** the order of the columns in the output file is the same as the order of the columns in the first input file. The columns: _prid_, _dqc_, _sct_ and _rep_ are added after the other columns in the output file.
+In case one of the _--varname.opt_ columns is not available in the input file, then it appears after the other columns in the output file.
 
 The separator used in the input file can be specified with _--separator_ , while the separator to use in the output file can be specified by _--separator.out_ .
 
