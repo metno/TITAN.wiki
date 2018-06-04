@@ -5,6 +5,7 @@ A minimum number of observations (_--n.buddy_) is required to be available in th
 A loop over several buddy-check -applied sequentially- could be set (_--i.buddy_ specifies the number of iterations).
 
 The buddy check compares the value _obs_ of the centroid observation against the averaged value in the square-box _avg_ .
+It is possible to assign priorities to the different providers (_--prio.buddy_). One positive value for each provider. The lower the number the more priority that provider gets. In the first round of the buddy check, high priority observations are not compared against lower priority observations. From the second round onwards, priorities are ignored.
 
 In the case of temperature, elevation differences are taken into account because all observations are reported to the elevation of the centroid observation before averaging (by assuming a linear vertical profile of temperature with a lapse rate of -0.0065 degC/m as defined in the ICAO international standard atmosphere).
 
