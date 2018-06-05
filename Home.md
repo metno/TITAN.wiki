@@ -3,7 +3,7 @@ TITAN has been tested or it is currently under test for:
 
 | variable name   | abbreviation | command-line argument | comment       |
 |:---------------:|:------------:|:---------------------:|:-------------:|
-| air temperature | T            | _--variable T_        | default value |
+| air temperature | T            | _--variable T_        | default |
 | total precipitation amount | RR | _--variable RR_ |  |
 | relative humidity | RH | _--variable RR_ |  |
 | surface snow thickness | SD | _--variable SD_ |  |
