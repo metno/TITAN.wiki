@@ -1,4 +1,4 @@
-Compare an observation against its neighbours (i.e. buddies) in a predefined square-box.
+Compare an observation against its neighbours (i.e. buddies) in a predefined square-box (_--dr.buddy_).
 
 A minimum number of observations (_--n.buddy_) is required to be available in the square-box and the range of elevations in the square-box must not exceed _--dz.buddy_ metres.
 
