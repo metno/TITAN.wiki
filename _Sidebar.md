@@ -19,6 +19,7 @@
 * [Plausibility check](https://github.com/metno/TITAN/wiki/Plausibility-check)
 * [Climatological check](https://github.com/metno/TITAN/wiki/climatological-check)
 * [Buddy-check](https://github.com/metno/TITAN/wiki/buddy-check)
+* [Buddy-check Event-based](https://github.com/metno/TITAN/wiki/buddy-check_event)
 * [STEVE](https://github.com/metno/TITAN/wiki/steve)
 * [Puddle-check](https://github.com/metno/TITAN/wiki/puddle-check)
 * [First-guess check (det)](https://github.com/metno/TITAN/wiki/fg-det)
