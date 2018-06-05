@@ -11,16 +11,17 @@ Data Quality Control flags:
 | 2           |   1     |    no    | missing metadata                          | --nometa.code |
 | 3           |   2     |    no    | plausibility test                         | --p.code |
 | 4           |   3     |    yes   | climatological check                      | --clim.code|
-| 5           |   4     |    no    | buddy check                               | --buddy.code|
-| 6           |   9     |    yes   | STEVE (1st round)                         | --steve.code|
-| 7           |   12    |    yes   | puddle check (1st round)                  | --puddle.code|
-| 8           |   8     |    yes   | first-guess check (det)                   | --fg.code |
-| 9           |   10    |    yes   | first-guess check (ens)                   | --fge.code|
-| 10          |   5     |    no    | SCT                                       | --sct.code|
-| 11          |   6     |    yes   | DEM check                                 | --dem.code|
-| 12          |   9     |    yes   | STEVE (2nd round)                         | --steve.code|
-| 13          |   12    |    yes   | puddle check (2nd round)                  | --puddle.code|
-| 14          |   7     |    no    | isolated station                          | --iso.code|
+| 5           |   13    |    yes   | buddy check (event-based)                 | --buddy_eve.code|
+| 6           |   4     |    no    | buddy check                               | --buddy.code|
+| 7           |   9     |    yes   | STEVE (1st round)                         | --steve.code|
+| 8           |   12    |    yes   | puddle check (1st round)                  | --puddle.code|
+| 9           |   8     |    yes   | first-guess check (det)                   | --fg.code |
+| 10          |   10    |    yes   | first-guess check (ens)                   | --fge.code|
+| 11          |   5     |    no    | SCT                                       | --sct.code|
+| 12          |   6     |    yes   | DEM check                                 | --dem.code|
+| 13          |   9     |    yes   | STEVE (2nd round)                         | --steve.code|
+| 14          |   12    |    yes   | puddle check (2nd round)                  | --puddle.code|
+| 15          |   7     |    no    | isolated station                          | --iso.code|
 
 Abbreviations stand for: 
 * STEVE, iSolaTed EVent tEst.
