@@ -6,8 +6,8 @@ By definition, the event A is occurring at a station point if the observed value
 
 | obs centroid | T < 1 | T >= 1 |
 |--------------|-------|--------|
-| A "yes" | P(A "yes" | buddies) < (T*100)% | A "yes" in less than T buddies |
-| A "no"  | P(A "no" | buddies ) < (T*100)% | A "no" in less than T buddies |
+| A "yes" | P(A "yes" \| buddies) < (T*100)% | A "yes" in less than T buddies |
+| A "no"  | P(A "no" \| buddies ) < (T*100)% | A "no" in less than T buddies |
 
 where P(A "xxx" | buddies ) = number of buddies where event is "xxx" / number of buddies.
 
