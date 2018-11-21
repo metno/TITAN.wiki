@@ -21,10 +21,10 @@ The OI require the specification of _eps2_ (specified by the user) and _Dh_ (pre
 The OIs return for each gridpoint two IDIs: _IDIlt_ and _IDIge_ .
 IF _IDIlt_ >= _IDIge_ then the event _EveLT_ is more likely to occur at that gridpoint and we have a _EveLTpoint_, otherwise we have a _EveGEpoint_ .
 
-At this point we can perform the puddle check.
-Patches of connected _EveLTpoint_ are detected and aggregated into one or more _EveLTclump(s)_ .
-Each clump is characterized by the number of observations in it and if this number is less than a predefined threshold _n_lt_ , then those observations are flagged as failing the puddle check.
-The same test is performed for _EveGT_ but with the threshold _n_ge_ .
+At this point we can perform the puddle check, which is based on the two test:
+* if an _EveLT_ observation is located in an region with a strong prevalence _EveGEpoints_ or the other way around (_EveGE_ observation in a region of _EveLTpoints_), then those observations are flagged as failing the puddle check
+* Patches of connected _EveLTpoint_ are detected and aggregated into one or more _EveLTclump(s)_ .
+Each clump is characterized by the number of observations in it and if this number is less than a predefined threshold _n_lt_ , then those observations are flagged as failing the puddle check. The same test is performed for _EveGT_ but with the threshold _n_ge_ .
 
 It is possible to define more than one threshold _thres_ .
 Then, for each _thres_ value it is possible to define the corresponding _n_lt_ and _n_ge_ values.
