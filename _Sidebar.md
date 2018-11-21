@@ -21,7 +21,7 @@
 * [Buddy-check Event-based](https://github.com/metno/TITAN/wiki/buddy-check_event)
 * [Buddy-check](https://github.com/metno/TITAN/wiki/buddy-check)
 * [STEVE](https://github.com/metno/TITAN/wiki/steve)
-* [Puddle-check](https://github.com/metno/TITAN/wiki/puddle-check)
+* [Puddle-check](https://github.com/metno/TITAN/wiki/Puddle-check-over-multiple-thresholds)
 * [First-guess check (det)](https://github.com/metno/TITAN/wiki/fg-det)
   * [check for suspect dry-observation](https://github.com/metno/TITAN/wiki/fg-det-radar)
 * [First-guess check (ens)](https://github.com/metno/TITAN/wiki/fg-ens)
