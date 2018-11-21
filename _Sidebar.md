@@ -20,7 +20,7 @@
 * [Climatological check](https://github.com/metno/TITAN/wiki/climatological-check)
 * [Buddy-check Event-based](https://github.com/metno/TITAN/wiki/buddy-check_event)
 * [Buddy-check](https://github.com/metno/TITAN/wiki/buddy-check)
-* [STEVE](https://github.com/metno/TITAN/wiki/steve)
+* [STEVE](https://github.com/metno/TITAN/wiki/https://github.com/metno/TITAN/wiki/Isolated-event-test-(STEVE)-over-multiple-thresholds)
 * [Puddle-check](https://github.com/metno/TITAN/wiki/Puddle-check-over-multiple-thresholds)
 * [First-guess check (det)](https://github.com/metno/TITAN/wiki/fg-det)
   * [check for suspect dry-observation](https://github.com/metno/TITAN/wiki/fg-det-radar)
