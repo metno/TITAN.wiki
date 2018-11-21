@@ -41,8 +41,8 @@ Parameters
 | titan_path | character | path to the TITAN directory |
 | dobs_k.puddle | numeric | _k_ number of nearest stations used to setup the OI grid | 
 | Dh_min.puddle | numeric | _Dhmin_ minimum allowed value for the horizontal de-correlation length in the OI |
-| thres.puddle | numeric, array | thresholds used to define events (same units of the specified variable). Each threshold defines two events: (1) observed precipitation is less than the threshold; (2) observed precipitation is greater or equal to the threshold. The thresholds are then used to transform the observations into _Yes_ and _No_ as described in the ''Description''. |
 | eps2.puddle | numeric | parameter governing the OI used to calculate IDI. It should take a value close to 0 but not exactly 0 (e.g., 0.1). In a standard OI, this parameter is the ratio between the observation and the background error variances and it can be used to force the analysis to fit the observations almost exactly. The smallest the value, the more the IDI will try to be equal to 1 at station locations. As a drawback, a very small value (e.g., 0.0001) might introduce sharp gradients and IDI values greater than 1 in data dense areas. |
+| thres.puddle | numeric, array | thresholds used to define events (same units of the specified variable). Each threshold defines two events: (1) observed precipitation is less than the threshold; (2) observed precipitation is greater or equal to the threshold. The thresholds are then used to transform the observations into _Yes_ and _No_ as described in the ''Description''. |
 | n_lt.puddle | numeric, array | ''n_lt'' puddle check threshold(s) (see the Description) | 
 | n_ge.puddle | numeric, array | ''n_ge'' puddle check threshold(s) (see the Description) | 
 
