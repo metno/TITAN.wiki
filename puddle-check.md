@@ -11,24 +11,23 @@ The average distance ( _Dh_ , in km) between a station and its nearest _k_ stati
 A minimum value _Dhmin_ is pre-set for _Dh_ , such as to avoid too small values that would create problems in some regions if the station distribution is inhomogenous over the domain.
 The grid resolution is set to _Dh_ divided by _k_ .
 
-The first step is the definition of a threshold _thres_ (e.g., 0.1 mm). The threshold defines two events: _EveLT_ ''the observation has a value smaller than _thres_ '' ; _EveGE_ ''the observation has a value greater than _thres_ ''.
-Focusing on one event, the continuous observations are transformed into binary observations, such as: _Yes_ where the event is observed and _No_ where the event is not observed.
-The observational network is naturally divided into two subsets (i) the _Yes_ observations (ii) the _No_ observations.
+The first step is the definition of a threshold _thres_ (e.g., 0.1 mm). The threshold defines two complementary events: _EveLT_ ''the observation has a value smaller than _thres_ '' ; _EveGE_ ''the observation has a value greater than _thres_ ''.
+The continuous observations are transformed into binary observations depending on the event that is TRUE for the observation. 
+The observational network is naturally divided into two subsets (i) the _EveLT_ observations (ii) the _EveGE_ observations.
 
-As a second step, we aim at establishing whether at an arbitrary gridpoint the event is more likely to occur or not.
+As a second step, we aim at establishing which event is more likely to occur at an arbitrary gridpoint.
 Two OIs are performed separately to compute the Integral Data Influences (IDIs) for the two subsets of observations.
 The OI require the specification of _eps2_ (specified by the user) and _Dh_ (previously computed). 
-The OIs return for each gridpoint two IDIs: _YesIDI_ and _NoIDI_ .
-IF _YesIDI_ >= _NoIDI_ then the event is more likely to occur at that gridpoint and we have a _YesPoint_, otherwise if _YesIDI_ < _NoIDI_ the event is more likely to not occur at the gridpoint and we have a __NoPoint_ .
+The OIs return for each gridpoint two IDIs: _IDIlt_ and _IDIge_ .
+IF _IDIlt_ >= _IDIge_ then the event _EveLT_ is more likely to occur at that gridpoint and we have a _EveLTpoint_, otherwise we have a _EveGEpoint_ .
 
 At this point we can perform the puddle check.
-Patches of connected _YesPoint_ are detected and aggregated into one or more _YesClump(s)_ .
-Each clump is characterized by the number of observations in it and if this number is less than a predefined threshold _n_ , then those observations are flagged as failing the puddle check.
-
-The procedure is applied to _EveLT_ and _EveGE_ , separately, and it is possible to set two different thresholds, namely: ''n_lt'' and ''n_ge''.
+Patches of connected _EveLTpoint_ are detected and aggregated into one or more _EveLTclump(s)_ .
+Each clump is characterized by the number of observations in it and if this number is less than a predefined threshold _n_lt_ , then those observations are flagged as failing the puddle check.
+The same test is performed for _EveGT_ but with the threshold _n_ge_ .
 
 It is possible to define more than one threshold _thres_ .
-Then, for each _thres_ value it is possible to define the corresponding ''n_lt'' and ''n_ge'' values.
+Then, for each _thres_ value it is possible to define the corresponding _n_lt_ and _n_ge_ values.
 
 
 Parameters
