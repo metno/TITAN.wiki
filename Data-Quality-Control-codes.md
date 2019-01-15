@@ -16,12 +16,13 @@ Data Quality Control flags:
 | 7           |   9     |    yes   | STEVE (1st round)                         | --steve.code|
 | 8           |   12    |    yes   | puddle check (1st round)                  | --puddle.code|
 | 9           |   8     |    yes   | first-guess check (det)                   | --fg.code |
-| 10          |   10    |    yes   | first-guess check (ens)                   | --fge.code|
-| 11          |   5     |    no    | SCT                                       | --sct.code|
-| 12          |   6     |    yes   | DEM check                                 | --dem.code|
-| 13          |   9     |    yes   | STEVE (2nd round)                         | --steve.code|
-| 14          |   12    |    yes   | puddle check (2nd round)                  | --puddle.code|
-| 15          |   7     |    no    | isolated station                          | --iso.code|
+| 10           |   14    |    yes   | 2nd first-guess check (det)                   | --fg2.code |
+| 11          |   10    |    yes   | first-guess check (ens)                   | --fge.code|
+| 12          |   5     |    no    | SCT                                       | --sct.code|
+| 13          |   6     |    yes   | DEM check                                 | --dem.code|
+| 14          |   9     |    yes   | STEVE (2nd round)                         | --steve.code|
+| 15          |   12    |    yes   | puddle check (2nd round)                  | --puddle.code|
+| 16          |   7     |    no    | isolated station                          | --iso.code|
 
 Abbreviations stand for: 
 * STEVE, iSolaTed EVent tEst.
