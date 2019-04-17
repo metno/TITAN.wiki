@@ -8,14 +8,14 @@ TITAN has been tested or it is currently under test for:
 | relative humidity | RH | _--variable RR_ |  |
 | surface snow thickness | SD | _--variable SD_ |  |
 
-Errors in meteorological data can be divided in (copied from Gandin, 1988):
+Errors in meteorological data can be divided in (almost copied from Gandin, 1988):
 * Random errors: caused by many independent factors; distributed more or less symmetrically around zero; do not depend on the measured value. In addition, meteorological data may present random errors correlated in space. Random errors are due to the joint action of:
    * Observational errors: inherent in all data.
    * Representativeness errors: deviations caused by small-scale perturbations (also called micrometeorological error or representativity error or representation error). Their variance is significantly higher than that of observational errors.
 * Systematic errors: caused by scale shift of the instrument and an influence of some more or less persistent factor which is not accounted for (or accounted for imprecisely); distributed asymmetrically with respect to zero; often persistent in time. Correlated random errors often behave like systematic errors, however they are usually not persistent in time.
 * Rough errors (or large errors): caused by malfunctioning of measuring device and by mistakes during data processing, transmission and reception. Very large rough errors are usually referred as gross errors.
 
-TITAN makes available to the user several tests aiming at detecting those observations that are most likely affected by: gross errors, large systematic errors and large representativeness errors.
+TITAN makes available to the user several tests aiming at detecting those observations that are most likely affected by: gross errors or rough errors; large systematic errors; large representativeness errors.
 
 Good to know:
 * the tests are applied sequentially and each test gets its own code, which is assigned to the suspicious observations.
