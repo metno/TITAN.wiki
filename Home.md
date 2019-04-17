@@ -8,15 +8,18 @@ TITAN has been tested or it is currently under test for:
 | relative humidity | RH | _--variable RR_ |  |
 | surface snow thickness | SD | _--variable SD_ |  |
 
+Errors in meteorological data can be divided in (copied from Gandin, 1988):
+* Random errors: caused by many independent factors; distributed more or less symmetrically around zero; do not depend on the measured value. In addition, meteorological data may present random errors correlated in space. Random errors are due to the joint action of:
+   * Observational errors: inherent in all data.
+   * Representativeness errors: deviations caused by small-scale perturbations (also called micrometeorological error or representativity error or representation error). Their variance is significantly higher than that of observational errors.
+* Systematic errors: caused by scale shift of the instrument and an influence of some more or less persistent factor which is not accounted for (or accounted for imprecisely); distributed asymmetrically with respect to zero; often persistent in time. Correlated random errors often behave like systematic errors, however they are usually not persistent in time.
+* Rough errors (or large errors): caused by malfunctioning of measuring device and by mistakes during data processing, transmission and reception. Very large rough errors are usually referred as gross errors.
 
-Several tests are applied sequentially to detect those observations that are most likely affected by: gross measurement errors, large systematic errors and large representativeness errors.
-* An observation affected by _gross measurement error_ does not contain any information on the true atmospheric state.
-* An observation affected by _large systematic error_ contains inaccurate information about the true atmospheric state, such that it cannot be trusted as a correct observation.
-* An observation is said to have a _large representativeness error_ if its value cannot be accurately predicted by using the neighbouring observations. The observation is significantly influenced by local atmospheric conditions, where _local_ meant having spatial scales smaller than the average distance between the observation and its neighbours.
+TITAN makes available to the user several tests aiming at detecting those observations that are most likely affected by: gross errors, large systematic errors and large representativeness errors.
 
-Each test gets its own data quality code, which is assigned to the "suspect" observations.
-
-The strategy we follow is to divide the observations depending on the observation providers. The TITAN tests can use different thresholds and parameters that are also specified as a function of the observation provider. As a result, the user is free to use the same TITAN tests with different settings depending on the observation provider.
+Good to know:
+* the tests are applied sequentially and each test gets its own code, which is assigned to the suspicious observations.
+* different test parameters (e.g., thresholds) can be specified for different data sources (or observation providers).
 
 
 Command line
@@ -27,3 +30,7 @@ $>./titan.R input_file output_file [options]
 ```
 
 The detailed description of the input/output is reported [here](https://github.com/metno/TITAN/wiki/Input---Output)
+
+References
+----------
+Gandin, L.S., 1988: Complex Quality Control of Meteorological Observations. Mon. Wea. Rev., 116, 1137–1156, https://doi.org/10.1175/1520-0493(1988)116<1137:CQCOMO>2.0.CO;2
