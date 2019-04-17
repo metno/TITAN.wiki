@@ -2,7 +2,7 @@
 
   `./titan.R test/privateObs_20180326T08Z.txt ~/data/out.txt --input.files test/kdvh_Norway_wmo_2018032608.txt,test/kdvh_Norway_nowmo_nomet_2018032608.txt,test/kdvh_Norway_nowmo_met_2018032608.txt,test/smhi_Sweden_2018032608.txt -c --varname.elev elev,z,z,z,z --varname.value TA,TA,TA,TA,TA --prid 9,1,2,6,4 -v`
 
-add e.g. `--varname.opt FF` to customize the TITAN output `out.txt` such that the input column-field `FF` is included in the output.
+   add e.g. `--varname.opt FF` to customize the TITAN output `out.txt` such that the input column-field `FF` is included in the output.
 
 * **customize the standard run** use the --doit.clim option to skip the climatological test for the provider "privateObs":
 
