@@ -23,7 +23,7 @@ Furthermore, the OI provides an estimate of the observation and Cross-Validation
 
 The SCT can be written as:
 
-(_obs_ - _CVpred_ )*2 / ( _varObs_ + _varCVpred_ ) > _T^2_
+(_obs_ - _CVpred_ )^2 / ( _varObs_ + _varCVpred_ ) > _T^2_
 
 where the threshold _T^2_ is defined by _--thr.sct_ and it can be specified as a global value or as a provider-dependent threshold through a vector of values of the same length of the observation providers.
 In addition, it is possible to specify asymmetrical thresholds for the SCT: _--thrpos.sct_ values will be used when the CVresidual (i.e., _obs_ - _CVpred_) is positive; _--thrneg.sct_ when the CVresidual is negative. 
