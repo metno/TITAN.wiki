@@ -1,3 +1,5 @@
+[Good to know before the description begins: it is possible to manually set the coefficients to a provider-dependent value with the command line option _const.corep_ . Example provided [here](https://github.com/metno/TITAN/wiki/command-line-examples).]
+
 The Optimal Interpolation formulation we refer to is the one presented in the papers by Uboldi et al. (2008) and Lussana et al. (2010) and the concept of observation representativeness is strictly linked to the representativeness (or representativity) error (Lussana et al., 2010). In spatial interpolation, the representativeness error is often the most significant component of the observation error.
 
 The coefficient of representativeness for the j-th observation is indicated as _coRep(j)_ and it combines the direct estimate of the representativeness error obtained from the OI diagnostics with the prior assumptions about the reliability of the different sub-networks (or observation providers) building up the observing system.
