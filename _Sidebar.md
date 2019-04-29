@@ -1,5 +1,6 @@
 * [TITAN](https://github.com/metno/TITAN/wiki/home)
 * [Data Quality Control codes](https://github.com/metno/TITAN/wiki/Data-Quality-Control-codes)
+* [How-to quality control temperature data](https://github.com/metno/TITAN/wiki/How-to-quality-control-temperature-data)
 * [Observation Input/Output](https://github.com/metno/TITAN/wiki/Input---Output)
   * [Blacklist and Keeplist](https://github.com/metno/TITAN/wiki/Special-lists-of-observations)
 * [Gridded field as input](https://github.com/metno/TITAN/wiki/Read_files)
