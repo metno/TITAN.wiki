@@ -8,9 +8,10 @@ However, in this case the command-line arguments start with (insted of using _--
 * _--t2m.dem..._ for the digital elevation model 
 * _--wind..._ for the wind speed. If _--windspeed.varname_ is specified than it is assumed that the variable in the netCDF file is the windspeed, otherwise the _--u.varname_ (x-component of the wind) and _--v.varname_ (y-component) must be specified (or the TITAN crashes).
 
-The specification of all the command-line arguments can be a tedious operation, there is a shortcut if you are using meps netCDF files.
+The specification of all the command-line arguments can be a tedious operation, there is a shortcut if you are using MEPS netCDF files.
 * use the command-line argument _--rr.wcor.filesetup meps_
 * use the command-line argument _--rr.wcor.filemeps your_filename.nc_
 
-TITAN assumes you are using a meps file, the netCDF parameters will be set accordingly and both the temperature, the surface geopotential and the x-y wind components will be read from "your_filename.nc".
-NOTE: the meps file we are referring to are of the type [meps_allmembers_extracted_2_5km_latest.nc](http://thredds.met.no/thredds/catalog/meps25files/catalog.html)
+TITAN assumes you are using a MEPS file, the netCDF parameters will be set accordingly and both the temperature, the surface geopotential and the x-y wind components will be read from "your_filename.nc".
+
+NOTE: MEPS file format is as [meps_allmembers_extracted_2_5km_latest.nc](http://thredds.met.no/thredds/catalog/meps25files/catalog.html)
