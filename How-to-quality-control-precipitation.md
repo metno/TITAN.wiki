@@ -1,6 +1,4 @@
-!!!Page Under Construction!!!
-=============================
+The following command line performs the quality control of precipitation over thousand of observations in Scandinavia.
 
-`
-./titan.R test/obs_rr1_prid1_20190101T04Z.txt ~/data/out.txt --input.files test/obs_rr1_prid2_20190101T04Z.txt,test/obs_rr1_prid3_20190101T04Z.txt,test/obs_rr1_prid5_20190101T04Z.txt,test/obs_rr1_prid7_20190101T04Z.txt --varname.elev elev --varname.value value --config.file test/test_precipitation_01.cfg --prid 1,2,3,5,7 --prio.buddy_eve 1,1,100,1,1 --prio.buddy 1,1,100,1,1 --fg.file /home/cristianl/data/titan_test/norway.mos.sri-acrr-1h.qqt-noclass-clfilter-vpr-clcorr-block.utm33-1000.20190101T04Z.nc --fge.file /home/cristianl/data/titan_test/met_analysis_raw_1_0km_nordic_20190101T04Z.nc --dem.file /home/cristianl/data/titan_test/meps_gmted2010_1km_topo_topdown.nc --t2m.demfile /home/cristianl/data/titan_test/meps_gmted2010_1km_topo_topdown.nc --t2m.file /home/cristianl/data/titan_test/met_analysis_raw_1_0km_nordic_20190101T04Z.nc --thrperc.fg 1000,1000,1,1000,1000 --eps2.sct 0.5,0.5,1,0.5,0.5 --const.corep 0.5,0.5,1,0.5,0.5 --n.cool 5,1,1,5,1,1
-`
+`./titan.R test/test_precipitation_obs_prid1.txt ~/data/out.txt --input.files test/test_precipitation_obs_prid2.txt,test/test_precipitation_obs_prid3.txt,test/test_precipitation_obs_prid5.txt,test/test_precipitation_obs_prid7.txt --varname.elev elev --varname.value value --config.file test/test_precipitation_01.cfg --prid 1,2,3,5,7 --prio.buddy_eve 1,1,100,1,1 --prio.buddy 1,1,100,1,1 --fg.file test/test_precipitation_fg.nc --fge.file test/test_precipitation_fge.nc --dem.file test/dem.nc --t2m.demfile test/test_precipitation_fge.nc --t2m.file test/test_precipitation_fge.nc --thrperc.fg 1000,1000,1,1000,1000 --eps2.sct 0.5,0.5,1,0.5,0.5 --const.corep 0.5,0.5,1,0.5,0.5 --n.cool 5,2,2,5,2,2,2,2,2,2,2,2 --radarout`
+
