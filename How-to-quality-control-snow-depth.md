@@ -2,9 +2,9 @@ The following command line performs the quality control of snow-depth data over 
 
 `./titan.R test/test_sd_surfex_obs.txt test_sd_surfex_out.txt --fg.file test/test_sd_surfex_fg.nc --config.file test/test_sd_surfex_01.cfg`
 
-The observations to check are provided in the file _test/test_sd_surfex_obs.txt_ and the quality controlled observations are returned in _test_sd_surfex_out_ .
+The observations to check are provided in the file [test/test_sd_surfex_obs.txt](https://github.com/metno/TITAN/blob/devel/test/test_sd_surfex_obs.txt) and the quality controlled observations will be returned in _test_sd_surfex_out_ .
 
-The configuration file _test/test_sd_surfex_01.cfg_ provides all the information to read the data and perform the tests.
+The configuration file [test/test_sd_surfex_01.cfg](https://github.com/metno/TITAN/blob/devel/test/test_sd_surfex_01.cfg)  provides all the information to read the data and perform the tests.
 
 The most interesting test is the check against a first-guess field of snow-depth, which is provided as a gridded field in the netcdf file _test/test_sd_surfex_fg.nc_ .
 
