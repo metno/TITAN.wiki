@@ -44,10 +44,10 @@ The command line arguments to use are: _--input.offset_ , _--input.negoffset_ (o
 
 The adjustment is:
 
-```
+`
 adjusted_observation = observation * correction_factor* (-1)^sign(correction_factor) + 
                        offset * (-1)^sign(offset)
-```
+`
 
 Abbreviations
 -------------
