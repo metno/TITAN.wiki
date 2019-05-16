@@ -23,8 +23,6 @@
 * [Climatological check](https://github.com/metno/TITAN/wiki/climatological-check)
 * [Buddy-check Event-based](https://github.com/metno/TITAN/wiki/buddy-check_event)
 * [Buddy-check](https://github.com/metno/TITAN/wiki/buddy-check)
-* [STEVE](https://github.com/metno/TITAN/wiki/Isolated-event-test-(STEVE)-over-multiple-thresholds)
-* [Puddle-check](https://github.com/metno/TITAN/wiki/Puddle-check-over-multiple-thresholds)
 * [First-guess check (det)](https://github.com/metno/TITAN/wiki/fg-det)
   * [check for suspect dry-observation](https://github.com/metno/TITAN/wiki/fg-det-radar)
 * [First-guess check (ens)](https://github.com/metno/TITAN/wiki/fg-ens)
@@ -37,5 +35,7 @@
 * [Coefficient of observation representativeness](https://github.com/metno/TITAN/wiki/Coefficient-of-observation-representativeness)
 * [Precipitation correction for wind-induced undercatch](https://github.com/metno/TITAN/wiki/precipitation_undercatch)
 * [Radar as output](https://github.com/metno/TITAN/wiki/radar-precipitation-as-output)
+* [STEVE](https://github.com/metno/TITAN/wiki/Isolated-event-test-(STEVE)-over-multiple-thresholds)
+* [Puddle-check](https://github.com/metno/TITAN/wiki/Puddle-check-over-multiple-thresholds)
 
 
