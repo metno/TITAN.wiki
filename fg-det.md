@@ -1,3 +1,4 @@
+!!!Page under construction!!! 
 First-guess check, deterministic version
 ========================================
 The first-guess check compares in-situ observations against a gridded field (e.g. the output of a deterministic numerical model).
@@ -17,6 +18,14 @@ Two possible ways to do it:
 
 2. asymmetric check ( threshold for positive deviations _--thrpos.fg_ ; threshold for negative deviations _--thrneg.fg_ ). An observation is flagged as "suspect" if:
 
-  `
+  ```
   (observation - first_guess) > positive_deviation_threshold  OR  (first_guess - observations) > negative_deviation_threshold 
-  `
+  ```
+
+3. check based on percentage
+
+   (threshold for deviations _--thrperc.fg_)
+
+   (threshold for deviations _--thrposperc.fg_)
+
+   (threshold for deviations _--thrnegperc.fg_)
