@@ -24,20 +24,20 @@ Three possible ways to do it:
 
 3. percentage check 
 
-   by a symmetric threshold ( _--thrperc.fg_ ), suspect observation if:
+   by a threshold ( _--thrperc.fg_ ), where an observation is flagged as suspect if:
 
   ```
    abs((observation - first_guess) / first_guess) > percentage_threshold
   ```
 
-   or asymmetric thresholds ( _--thrposperc.fg_ ; _--thrnegperc.fg_ ), 
-   suspect observation if:
+   or by thresholds ( _--thrposperc.fg_ ; _--thrnegperc.fg_ ), where an observation is flagged as suspect if:
    
-   ```
-   dev > 0 & abs((observation - first_guess) / first_guess) > positive_percentage_threshold
-   ```
+  ```
+   observation - first_guess > 0 & abs((observation - first_guess) / first_guess) > percentage_threshold_positive
+  ```
+
    or
    
-   ```
-   dev < 0 & abs((observation - first_guess) / first_guess) > negative_percentage_threshold
-   ```
+  ```
+   observation - first_guess < 0 & abs((observation - first_guess) / first_guess) > percentage_threshold_negative
+  ```
