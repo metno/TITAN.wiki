@@ -9,23 +9,35 @@ Extract the first-guess values at station locations by using a bilinear interpol
 Note that temperature is adjusted for elevation differences between the station elevation and the digital elevation model.
 
 
-Two possible ways to do it:
+Three possible ways to do it:
 
 1. symmetric check (threshold for deviations _--thr.fg_ ) . An observation is flagged as "suspect" if:
   ```
-  abs( observation - first_guess ) > threshold
+  abs(observation - first_guess) > threshold
   ```
 
-2. asymmetric check ( threshold for positive deviations _--thrpos.fg_ ; threshold for negative deviations _--thrneg.fg_ ). An observation is flagged as "suspect" if:
+2. asymmetric check (threshold for positive deviations _--thrpos.fg_ ; threshold for negative deviations _--thrneg.fg_ ). An observation is flagged as "suspect" if:
 
   ```
   (observation - first_guess) > positive_deviation_threshold  OR  (first_guess - observations) > negative_deviation_threshold 
   ```
 
-3. check based on percentage
+3. percentage check 
 
-   (threshold for deviations _--thrperc.fg_)
+   by a symmetric threshold ( _--thrperc.fg_ ), suspect observation if:
 
-   (threshold for deviations _--thrposperc.fg_)
+  ```
+   abs((observation - first_guess) / first_guess) > percentage_threshold
+  ```
 
-   (threshold for deviations _--thrnegperc.fg_)
+   or asymmetric thresholds ( _--thrposperc.fg_ ; _--thrnegperc.fg_ ), 
+   suspect observation if:
+   
+   ```
+   dev > 0 & abs((observation - first_guess) / first_guess) > positive_percentage_threshold
+   ```
+   or
+   
+   ```
+   dev < 0 & abs((observation - first_guess) / first_guess) > negative_percentage_threshold
+   ```
