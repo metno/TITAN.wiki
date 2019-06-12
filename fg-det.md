@@ -1,6 +1,7 @@
 First guess check, deterministic version (fg det)
+===================================
 
-!!!Page under construction!!!
+
 
 The first-guess check compares in-situ observations against a gridded field (e.g. the output of a deterministic numerical model).
 
@@ -10,22 +11,32 @@ Extract the first-guess values at station locations by using a bilinear interpol
 
 Three possible ways to do it:
 
-symmetric check (threshold for deviations --thr.fg ) . An observation is flagged as "suspect" if:
+1. symmetric check (threshold for deviations --thr.fg ) . An observation is flagged as "suspect" if:
 
 ```
 abs(observation - first_guess) > threshold
 ```
 
-asymmetric check (threshold for positive deviations --thrpos.fg ; threshold for negative deviations --thrneg.fg ). An observation is flagged as "suspect" if:
+2. asymmetric check (threshold for positive deviations --thrpos.fg ; threshold for negative deviations --thrneg.fg ). An observation is flagged as "suspect" if:
+
+```
 (observation - first_guess) > positive_deviation_threshold  OR  (first_guess - observations) > negative_deviation_threshold 
-percentage check
+```
 
-by a threshold ( --thrperc.fg ), where an observation is flagged as suspect if:
+3. percentage check by a threshold ( --thrperc.fg ), where an observation is flagged as suspect if:
 
+```
  abs((observation - first_guess) / first_guess) > percentage_threshold
+```
+
 or by thresholds ( --thrposperc.fg ; --thrnegperc.fg ), where an observation is flagged as suspect if:
 
+```
  observation - first_guess > 0 & abs((observation - first_guess) / first_guess) > percentage_threshold_positive
+```
+
 or
 
+```
  observation - first_guess < 0 & abs((observation - first_guess) / first_guess) > percentage_threshold_negative
+```
