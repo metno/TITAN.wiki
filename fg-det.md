@@ -11,7 +11,11 @@ Extract the first-guess values at station locations by using a bilinear interpol
 Three possible ways to do it:
 
 symmetric check (threshold for deviations --thr.fg ) . An observation is flagged as "suspect" if:
+
+```
 abs(observation - first_guess) > threshold
+```
+
 asymmetric check (threshold for positive deviations --thrpos.fg ; threshold for negative deviations --thrneg.fg ). An observation is flagged as "suspect" if:
 (observation - first_guess) > positive_deviation_threshold  OR  (first_guess - observations) > negative_deviation_threshold 
 percentage check
