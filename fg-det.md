@@ -5,7 +5,7 @@ First guess check, deterministic version
 
 The first-guess check compares in-situ observations against a gridded field (e.g. the output of a deterministic numerical model).
 
-Read the first guess field from a netCDF file as described here.
+Read the first guess field from a netCDF file as described [here](https://github.com/metno/TITAN/wiki/first-guess-det-files).
 
 Extract the first-guess values at station locations by using a bilinear interpolation. Note that the temperature is adjusted for elevation differences between the station elevation and the digital elevation model.
 
