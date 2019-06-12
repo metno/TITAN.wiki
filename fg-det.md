@@ -1,4 +1,4 @@
-First guess check, deterministic version (fg det)
+First guess check, deterministic version
 ===================================
 
 
