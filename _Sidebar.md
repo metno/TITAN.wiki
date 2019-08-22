@@ -14,8 +14,6 @@
     * [radar as output](https://github.com/metno/TITAN/wiki/radar-out-files)
     * [precipitation and temperature cross-check](https://github.com/metno/TITAN/wiki/precip-temp-crosscheck-files)
     * [precipitation correction](https://github.com/metno/TITAN/wiki/precip-undercatch-files)
-* [Command line examples](https://github.com/metno/TITAN/wiki/command-line-examples)
-  * [Relative humidity](https://github.com/metno/TITAN/wiki/relative_humidity)
 * [Precipitation and temperature cross-check](https://github.com/metno/TITAN/wiki/cross-chek_Precip_Temp)
 * [Plausibility check](https://github.com/metno/TITAN/wiki/Plausibility-check)
 * [Climatological check](https://github.com/metno/TITAN/wiki/climatological-check)
