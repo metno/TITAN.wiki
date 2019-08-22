@@ -32,7 +32,3 @@
     * [precipitation and temperature cross-check](https://github.com/metno/TITAN/wiki/precip-temp-crosscheck-files)
     * [precipitation correction](https://github.com/metno/TITAN/wiki/precip-undercatch-files)
 * [Radar as output](https://github.com/metno/TITAN/wiki/radar-precipitation-as-output)
-* [STEVE](https://github.com/metno/TITAN/wiki/Isolated-event-test-(STEVE)-over-multiple-thresholds)
-* [Puddle-check](https://github.com/metno/TITAN/wiki/Puddle-check-over-multiple-thresholds)
-
-
