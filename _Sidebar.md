@@ -3,6 +3,7 @@
 * [Command line arguments](https://github.com/metno/TITAN/wiki/Command_line_arguments)
 * [How-to quality control temperature](https://github.com/metno/TITAN/wiki/How-to-quality-control-temperature-data)
 * [How-to quality control precipitation](https://github.com/metno/TITAN/wiki/How-to-quality-control-precipitation)
+* [How-to quality control relative humidity](https://github.com/metno/TITAN/wiki/How-to-quality-control-relhum)
 * [How-to quality control snow depth](https://github.com/metno/TITAN/wiki/How-to-quality-control-snow-depth)
 * [Observation Input/Output](https://github.com/metno/TITAN/wiki/Input---Output)
   * [Blacklist and Keeplist](https://github.com/metno/TITAN/wiki/Special-lists-of-observations)
