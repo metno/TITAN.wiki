@@ -2,3 +2,4 @@
 
   `
   ./titan.R test/privateObs_20180326T08Z.txt ~/data/out.txt -v --variable RH --input.files test/kdvh_Norway_wmo_2018032608.txt,test/kdvh_Norway_nowmo_nomet_2018032608.txt,test/kdvh_Norway_nowmo_met_2018032608.txt,test/smhi_Sweden_2018032608.txt -c --varname.elev elev,z,z,z,z --varname.value UU,UU,UU,UU,UU --prid 9,1,2,6,4 --fg.type meps --fg.file test/meps_2_5km_20180326T00Z_test.nc --fg.t 201803260800 --debug --debug.dir ~/scratch --fge.type meps --fge.file test/meps_2_5km_20180326T00Z_test.nc --fge.t 201803260800 --dem.file test/dem.nc --dem.varname altitude --proj4dem "+proj=lcc +lat_0=63 +lon_0=15 +lat_1=63 +lat_2=63 +no_defs +R=6.371e+06" --laf.file test/laf.nc --laf.varname land_area_fraction --proj4laf "+proj=lcc +lat_0=63 +lon_0=15 +lat_1=63 +lat_2=63 +no_defs +R=6.371e+06" --laf.sct --dem --dem.fill --fg --thr.fg 50 --fge --infsd.fge 1.5 --infiqr.fge 1.5 --usefge.sct --thr.sct 8 --vmin 0 --vmax 100   
+   `
