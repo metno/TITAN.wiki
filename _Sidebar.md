@@ -18,6 +18,7 @@
   * [example2](https://github.com/metno/TITAN/wiki/SCT-example2)
   * [example3](https://github.com/metno/TITAN/wiki/SCT-example3)
 * [Check elevations against digital elevation model](https://github.com/metno/TITAN/wiki/check-elevations-against-digital-elevation-model)
+* [COOL test](https://github.com/metno/TITAN/wiki/cool)
 * [Isolated observations](https://github.com/metno/TITAN/wiki/isolated-observations)
 * [Coefficient of observation representativeness](https://github.com/metno/TITAN/wiki/Coefficient-of-observation-representativeness)
 * [Precipitation correction for wind-induced undercatch](https://github.com/metno/TITAN/wiki/precipitation_undercatch)
