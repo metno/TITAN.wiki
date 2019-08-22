@@ -14,8 +14,6 @@
     * [precipitation and temperature cross-check](https://github.com/metno/TITAN/wiki/precip-temp-crosscheck-files)
     * [precipitation correction](https://github.com/metno/TITAN/wiki/precip-undercatch-files)
 * [Command line examples](https://github.com/metno/TITAN/wiki/command-line-examples)
-  * [_--doit..._](https://github.com/metno/TITAN/wiki/doit)
-  * [Temperature](https://github.com/metno/TITAN/wiki/temperature)
   * [Precipitation](https://github.com/metno/TITAN/wiki/precipitation)
   * [Relative humidity](https://github.com/metno/TITAN/wiki/relative_humidity)
 * [Precipitation and temperature cross-check](https://github.com/metno/TITAN/wiki/cross-chek_Precip_Temp)
