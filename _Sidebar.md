@@ -1,5 +1,6 @@
 * [TITAN](https://github.com/metno/TITAN/wiki/home)
 * [Data Quality Control codes](https://github.com/metno/TITAN/wiki/Data-Quality-Control-codes)
+* [Command line arguments](https://github.com/metno/TITAN/wiki/Command_line_arguments)
 * [How-to quality control temperature](https://github.com/metno/TITAN/wiki/How-to-quality-control-temperature-data)
 * [How-to quality control precipitation](https://github.com/metno/TITAN/wiki/How-to-quality-control-precipitation)
 * [How-to quality control snow depth](https://github.com/metno/TITAN/wiki/How-to-quality-control-snow-depth)
