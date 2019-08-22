@@ -11,7 +11,7 @@ Data Quality Control flags:
 | ----------- |:-------:| :-------:|:-----------------------------------------:|:-------------:|
 | 1          |   6     |    yes   | DEM check                                 | --dem |
 | 2           |   11    |    yes   | precipitation and temperature cross-check | --ccrrt  |
-| 3           |   1     |    no    | missing metadata                          | |
+| 3           |   1     |    no    | missing data or metadata                          | |
 | 4           |   2     |    no    | plausibility test                         | |
 | 5           |   3     |    yes   | climatological check                      | --month.clim |
 | 6           |   13    |    yes   | buddy check (event-based)                 | --buddy_eve |
