@@ -44,3 +44,27 @@ The sub-regions are created by dividing the region in a grid having a predefined
 By default, the domain is divided in 20x20 boxes of approximately 77km(x) by 103km(y) each.
 
 ![FigO1](https://github.com/metno/TITAN/wiki/figs/domain.png)
+
+--doit arguments
+-----------------
+
+--doit..._ command line arguments can be used to specify whether the observations belonging to a particular provider are:
+* used and tested __1__
+* used and not tested __2__
+* not used and not tested __0__
+
+_--doit..._ is specified as a numeric vector, one value for each observation provider.
+
+Available combinations are:
+
+| test         | 0   | 1   | 2   | default |
+|:------------:|:---:|:---:|:---:|:-------:|
+| --doit.clim  | yes | yes | no  |  1      | 
+| --doit.buddy | yes | yes | yes |  1      | 
+| --doit.cool  | yes | yes | yes |  1      | 
+| --doit.fg    | yes | yes | yes |  1      | 
+| --doit.fge   | yes | yes | yes |  1      | 
+| --doit.sct   | yes | yes | yes |  1      | 
+| --doit.dem   | yes | yes | no  |  1      | 
+| --doit.iso   | yes | yes | yes |  1      | 
+
