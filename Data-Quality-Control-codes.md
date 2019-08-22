@@ -1,3 +1,5 @@
+**Updated to version 2.0.0**
+
 Data Quality Control flags:
 
 | quality code | Description  |
@@ -5,27 +7,24 @@ Data Quality Control flags:
 |   0          | ok           |
 
 
-| Order of application | Quality code (default) | Optional | Fail   | command-line  argument | latest version |
-| ----------- |:-------:| :-------:|:-----------------------------------------:|-------------:|--------------:|
-| 1          |   6     |    yes   | DEM check                                 | --dem.code| yes |
-| 2           |   11    |    yes   | precipitation and temperature cross-check | --ccrrt.code  | yes |
-| 3           |   1     |    no    | missing metadata                          | --nometa.code | yes |
-| 4           |   2     |    no    | plausibility test                         | --p.code | yes |
-| 5           |   3     |    yes   | climatological check                      | --clim.code| yes |
-| 6           |   13    |    yes   | buddy check (event-based)                 | --buddy_eve.code| yes |
-| 7           |   4     |    no    | buddy check                               | --buddy.code| yes |
-| 8           |   9     |    yes   | STEVE (1st round)                         | --steve.code| no |
-| 9           |   12    |    yes   | puddle check (1st round)                  | --puddle.code| no |
-| 10           |   8     |    yes   | first-guess check (det)                   | --fg.code | yes | 
-| 11          |   10    |    yes   | first-guess check (ens)                   | --fge.code| yes |
-| 12          |   5     |    no    | SCT                                       | --sct.code| yes |
-| 13          |   9     |    yes   | STEVE (2nd round)                         | --steve.code| no |
-| 14          |   12    |    yes   | puddle check (2nd round)                  | --puddle.code| no |
-| 15          |   15    |    yes   | cool test              | --cool.code| yes |
-| 16          |   7     |    no    | isolated station                          | --iso.code| yes |
+| # | Code | Optional | Description | command-line argument |
+| ----------- |:-------:| :-------:|:-----------------------------------------:|:-------------:|
+| 1          |   6     |    yes   | DEM check                                 | --dem |
+| 2           |   11    |    yes   | precipitation and temperature cross-check | --ccrrt  |
+| 3           |   1     |    no    | missing metadata                          | |
+| 4           |   2     |    no    | plausibility test                         | |
+| 5           |   3     |    yes   | climatological check                      | --month.clim |
+| 6           |   13    |    yes   | buddy check (event-based)                 | --buddy_eve |
+| 7           |   4     |    no    | buddy check                               | |
+| 8           |   8     |    yes   | first-guess check (det)                   | --fg |
+| 9          |   10    |    yes   | first-guess check (ens)                   | --fge |
+| 10          |   5     |    no    | SCT                                       | |
+| 11          |   15    |    yes   | cool test              | --cool |
+| 12          |   7     |    no    | isolated station                          | |
+
+Only optional tests require a command-line argument to be triggered.
 
 Abbreviations stand for: 
-* STEVE, iSolaTed EVent tEst.
 * cool, Check fOr hOLes in the field
 * SCT, Spatial Consistency Test.
 * _det_ and _ens_ . There are two first-guess checks, one against a deterministic first-guess field and a second against an ensemble of first-guess fields.
