@@ -1,1 +1,1 @@
-Copyright (C) 2018 MET Norway. NGCD is licensed under GPL version 3 or (at your option) any later version.
+Copyright (C) 2018 MET Norway. Titan is licensed under GPL version 3 or (at your option) any later version.
