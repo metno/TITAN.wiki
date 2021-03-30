@@ -1,41 +1,96 @@
-The TITAN Spatial Consistency Test (SCT) is described in the paper by Lussana et al. (2010).
-The SCT tests the likelihood of an observation given the values observed by the neighboring stations and it can be regarded as a sophisticated buddy-check.
-The test can be executed in a loop (_--i.sct_).
-The SCT can be performed independently over several sub-domains (see [Geographical settings](https://github.com/metno/TITAN/wiki/geographical-settings) ).
+Test based on the spatial analysis of deviations between observations and the spatial trend in a region.
+The spatial analysis method considered is Optimal Interpolation (OI).
 
-In the case of temperature, a reference vertical profile of temperature is estimated by using the observations in the sub-domain. The temperature profile described by Frei (2014) is fitted to the observed values, provided that the number of observations is greater than _--n.sct_ and that the difference between the 95-percentile and the 5-percentile must be greater than _--dz.sct_. If those two conditions are not satisfied, then a linear temperature profile is fitted to the observations (by assuming a linear vertical profile of temperature with a lapse rate of -0.0065 degC/m as defined in the ICAO international standard atmosphere).
+Around each observation, two circular regions are considered.
+An outer circle and an inner circle, both centered on the centroid.
+The outer circle is used to compute the spatial trend.
+The inner circle is used to compute the statistics used in the OI-based test.
+Bad observations are those that deviate too much with respect to the statistics computed through the neighbours.
 
-In the case of precipitation, the observed values are transformed with a Box-Cox transformation before undergoing the test. The parameter used in the Box-Cox transformation can be set with _--boxcox.lambda_ (default 0.5).
+Returned values are: the _p_-vector of the quality flags
 
-The SCT is based on Optimal Interpolation (OI) and the reference temperature profile is used to provide the prior temperature estimate (i.e. background) at observation locations, which might be regarded as a large scale temperature signal.
-The local scale signal is represented in the OI by means of a correlation function, which is a factorization of two exponential functions taking into account radial and vertical differences, respectively.
-The distances are scaled by using a de-correlation lengths.
-The vertical de-correlation length is fixed to _--Dver.sct_.
-The radial (horizontal) de-correlation length depends on the observation density and it is set to the 10-percentile of the distribution of distances (minimum allowed value is _--DhorMin.sct_).
-Optionally, the land area fraction may be used in the correlation function, so to decorrelate inland points from points along the coast (_--laf.sct_, _--laf.file_, _--proj4laf_ and _--lafmin.sct_).
-The third parameter determining how the local scales are represented in the OI is _--eps2.sct_, which is the ratio of observation error variance to background error variance and it should be set to a value smaller than 1.
-Note that _--eps2.sct_ can also be a vector specifying the value to use for each observation provider, in this case the vector must have the same length of the number of observation providers otherwise only the first element of the vector will be used as a constant value for _ep2.sct_.
-For example, if two providers are supplied to TITAN with _--eps.sct 0.5 1_ it means that the first provider has the ratio between variances that is half of the second, as a consequence the analysis will tend to say closer to the observed values provided by the first provider. 
+| flag | description |
+|------|-------------|
+| -999 | missing flag (observation not checked) |
+| 0  | good observation |
+| 1  | bad observation |
+| 11 | isolated observation, it is the only observation inside the inner circle |
+| 12 | isolated observation, less than `num_min_outer` observations inside outer circle |
 
-The OI provides the analysis _pred_ and the Cross-Validation analysis _CVpred_ values. This last value being the temperature estimate at an observation location obtained without using the observed value at that location.
-Furthermore, the OI provides an estimate of the observation and Cross-Validation analysis errors _varObs_ and _varCVpred_ , repsectively.
+The list of parameters is (type vector = it is possible to specify a sequence of buddy checks):
 
+| parameter | description | type |
+|-----------|-------------|------|
+| sct | do it, true or false | logical |
+| code.sct | code identifying bad observation | scalar |
+| i.sct | number of repetitions of the entire sequence of checks | scalar |
+| break.sct | break the loop over the checks if less than this number of observations has been flagged | scalar |
+| transf.sct | transform values | scalar |
+| doit.sct | specify on a provider basis if the observations have to be tested (0=no; 1=yes) | M-vector |
+| prio.sct | specify on a provider basis the priorities the observations have (the smaller the number, the higher the piority) | M-vector |
+| inner\_radius.sct | radius (m) of the inner circle | N-vector |
+| outer\_radius.sct | radius (m) of the outer circle | N-vector |
+| tpos.sct | threshold when the observed value is greater than the spatial trend | (N\*M)-vector |
+| tneg.sct | threshold when the observed value is smaller than the spatial trend | (N\*M)-vector |
+| eps2.sct | relative precision | (N\*M)-vector |
+| background\_elab\_type.sct | background elaboration | N-vector |
+| num\_min\_outer.sct | minimum number of observations required inside the outer circle | N-vector |
+| num\_max\_outer.sct | maximum number of observations used | N-vector |
+| num\_min\_prof.sct | background elaboration | N-vector |
+| min\_elev\_diff.sct | background elaboration | N-vector |
+| min\_horizontal\_scale.sct | lower limit for the horizontal decorrelation length scale in OI correlation function | N-vector |
+| max\_horizontal\_scale.sct | lower limit for the horizontal decorrelation length scale in OI correlation function | N-vector |
+| kth\_closest\_obs\_horizontal\_scale.sct | horizontal decorrelation length scale in OI correlation function is the average distance between an observation location and the k-th closest location | N-vector |
+| vertical\_scale.sct | vertical decorrelation length scale in OI correlation function | N-vector |
 
-The SCT can be written as:
+Notes:
+* N-vectors. where N is the number of buddy checks composing the sequence of checks.
+* M-vectors. where M is the number of providers.
+* (N\*M)-vectors. for each buddy check in the sequence and for each provider, specify one value.
+* doit.sct. one value for each provider. If only one value is specified, it is assumed it is the same for all providers.
+* prio.sct. one value for each provider. If only one value is specified, it is assumed it is the same for all providers.
+* tpos(tneg).sct. one value for each pair provider/test. If only one value is specified, it is assumed it is the same for all providers.
+* eps2.sct. ratio between observation error variance and background error variance. One value for each pair provider/test. If only one value is specified, it is assumed it is the same for all providers.
+* other vectors, if just one scalar value is passed, then it is usually recycled for all elements.
 
-(_obs_ - _CVpred_ )^2 / ( _varObs_ + _varCVpred_ ) > _T^2_
+R-examples
+==========
 
-where the threshold _T^2_ is defined by _--thr.sct_ and it can be specified as a global value or as a provider-dependent threshold through a vector of values of the same length of the observation providers.
-In addition, it is possible to specify asymmetrical thresholds for the SCT: _--thrpos.sct_ values will be used when the CVresidual (i.e., _obs_ - _CVpred_) is positive; _--thrneg.sct_ when the CVresidual is negative. 
-Analogously to _--thr.sct_, both _--thrpos.sct_ and _--thrneg.sct_ can be specified either as a single global value or as a vector of provider-dependent thresholds.
+```R
+system("export TITANR_PATH=$HOME/projects/titanlab/R/functions; ../titan.r --input.files data/observation_test_ta_prid01_p02000_pGE020percent.txt data/observation_test_ta_prid02_p00100_pGE003percent.txt --output.file data/out.txt --config.files ini/ta_test_titan.ini ini/ta_sct.ini")
+```
 
-_--thr.sct_ and _--eps2.sct_ should be specified. If not, a warning is displayed and they are set to the default values of _--thr.sct 16_ and  _--eps2.sct 0.5_ .
+```R
+conf <- list(
+# M = 2 observation providers
+#------------------------------------------------------------------------------
 
-Examples can be found [here](https://github.com/metno/TITAN/wiki/command-line-examples).
+             sct = T,
+             code.sct = 1,
+             i.sct = 10,
+             break.sct = 0,
 
-References
-----------
+# M vectors ((either 1 value or M) 
+             doit.sct = 1,
+             prio.sct = 1,
 
-* Frei, C., 2014. Interpolation of temperature in a mountainous region using nonlinear profiles and non‐Euclidean distances. International Journal of Climatology, 34(5), pp.1585-1605.
+# N = 2 sct_dual checks (either 1 value or N)
+             inner_radius.sct = c(10000,10000),
+             outer_radius.sct = 40000,
+             background_elab_type.sct=c("VerticalProfileTheilSen","VerticalProfile"),
+             num_min_outer.sct = 3,
+             num_max_outer.sct = 50,
+             num_min_prof.sct=c(5,10),
+             min_elev_diff.sct=c(10,250),
+             min_horizontal_scale.sct = 1000,
+             max_horizontal_scale.sct = 25000,
+             kth_closest_obs_horizontal_scale.sct = 3,
+             vertical_scale.sct = 200000,
 
-* Lussana, C., Uboldi, F. and Salvati, M.R., 2010. A spatial consistency test for surface observations from mesoscale meteorological networks. Quarterly Journal of the Royal Meteorological Society, 136(649), pp.1075-1088.
+# M * N (either 1 value or M*N)
+             tpos.sct = 2,
+             tneg.sct = 1,
+             eps2.sct = 0.1
+
+            )
+```

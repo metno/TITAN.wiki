@@ -1,34 +1,23 @@
-* [TITAN](https://github.com/metno/TITAN/wiki/home)
-* [Data Quality Control codes](https://github.com/metno/TITAN/wiki/Data-Quality-Control-codes)
-* [Command line arguments](https://github.com/metno/TITAN/wiki/Command_line_arguments)
-* [How-to quality control temperature](https://github.com/metno/TITAN/wiki/How-to-quality-control-temperature-data)
-* [How-to quality control precipitation](https://github.com/metno/TITAN/wiki/How-to-quality-control-precipitation)
-* [How-to quality control relative humidity](https://github.com/metno/TITAN/wiki/How-to-quality-control-relhum)
-* [How-to quality control snow depth](https://github.com/metno/TITAN/wiki/How-to-quality-control-snow-depth)
-* [Precipitation and temperature cross-check](https://github.com/metno/TITAN/wiki/cross-chek_Precip_Temp)
-* [Plausibility check](https://github.com/metno/TITAN/wiki/Plausibility-check)
-* [Climatological check](https://github.com/metno/TITAN/wiki/climatological-check)
-* [Buddy-check Event-based](https://github.com/metno/TITAN/wiki/buddy-check_event)
-* [Buddy-check](https://github.com/metno/TITAN/wiki/buddy-check)
-* [First-guess check (det)](https://github.com/metno/TITAN/wiki/fg-det)
-  * [check for suspect dry-observation](https://github.com/metno/TITAN/wiki/fg-det-radar)
-* [First-guess check (ens)](https://github.com/metno/TITAN/wiki/fg-ens)
-* [SCT](https://github.com/metno/TITAN/wiki/SCT)
-  * [example1](https://github.com/metno/TITAN/wiki/SCT-example1)
-  * [example2](https://github.com/metno/TITAN/wiki/SCT-example2)
-  * [example3](https://github.com/metno/TITAN/wiki/SCT-example3)
-* [Check elevations against digital elevation model](https://github.com/metno/TITAN/wiki/check-elevations-against-digital-elevation-model)
-* [COOL test](https://github.com/metno/TITAN/wiki/cool)
-* [Isolated observations](https://github.com/metno/TITAN/wiki/isolated-observations)
-* [Coefficient of observation representativeness](https://github.com/metno/TITAN/wiki/Coefficient-of-observation-representativeness)
-* [Precipitation correction for wind-induced undercatch](https://github.com/metno/TITAN/wiki/precipitation_undercatch)
-* [Observation Input/Output](https://github.com/metno/TITAN/wiki/Input---Output)
-  * [Blacklist and Keeplist](https://github.com/metno/TITAN/wiki/Special-lists-of-observations)
-  * [Gridded field as input](https://github.com/metno/TITAN/wiki/Read_files)
-    * [Read netCDF files](https://github.com/metno/TITAN/wiki/Read_netCDF_files)
-    * [first-guess, deterministic](https://github.com/metno/TITAN/wiki/first-guess-det-files)
-    * [first-guess, ensemble](https://github.com/metno/TITAN/wiki/first-guess-ens-files)
-    * [radar as output](https://github.com/metno/TITAN/wiki/radar-out-files)
-    * [precipitation and temperature cross-check](https://github.com/metno/TITAN/wiki/precip-temp-crosscheck-files)
-    * [precipitation correction](https://github.com/metno/TITAN/wiki/precip-undercatch-files)
-* [Radar as output](https://github.com/metno/TITAN/wiki/radar-precipitation-as-output)
+* [[Main]]
+   * [[Data quality control codes]]
+   * [[Input]]
+   * [[Output]]
+   * [[Algorithm]]
+* [[Good-to-know]]
+   * [[FG or Background]]
+   * [[How-to use --fg.files]]
+   * [[Data transformations]]
+   * [[Variables]]
+* [[Checks]]
+   * [[Metadata check]]
+   * [[Precipitation and temperature cross-check]]
+   * [[Check elevation against DEM]]
+   * [[Plausibility test]]
+   * [[Climatological check]]
+   * [[Buddy check]]
+   * [[FGT]]
+   * [[SCT]]
+   * [[SCT with FG]]
+   * [[SCT dual]]
+   * [[SCT dual with FG]]
+   * [[Isolation check]]

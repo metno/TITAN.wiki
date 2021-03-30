@@ -1,12 +1,4 @@
 Data Quality Control of in-situ observations.
-TITAN has been tested or it is currently under test for: 
-
-| variable name   | abbreviation | command-line argument | comment       |
-|:---------------:|:------------:|:---------------------:|:-------------:|
-| air temperature | T            | _--variable T_        | default |
-| total precipitation amount | RR | _--variable RR_ |  |
-| relative humidity | RH | _--variable RR_ |  |
-| surface snow thickness | SD | _--variable SD_ |  |
 
 Errors in meteorological data can be divided in (almost copied from Gandin, 1988):
 * Random errors: caused by many independent factors; distributed more or less symmetrically around zero; do not depend on the measured value. In addition, meteorological data may present random errors correlated in space. Random errors are due to the joint action of:
@@ -25,11 +17,17 @@ Good to know:
 Command line
 ------------
 
+Typically, a command line looks like:
+
 ```
-$>./titan.R input_file output_file [options]
+$>./titan.R --input.files fileIN_1.txt fileIN_2.txt ... fileIN_M.txt --output.file fileOUT --config.files test_1.ini test_2.ini ... test_J.ini --fg.files fgfile_1.ini fgfile_2.txt ... fgfile_B.txt
 ```
 
-The detailed description of the input/output is reported [here](https://github.com/metno/TITAN/wiki/Input---Output)
+* `--input.files` The text files with input data for the in-situ observations to check. One for each observation provider. More info [here](https://github.com/metno/titanlab/wiki/Input).
+* `--output.file` The text files with the titan results. More info [here](https://github.com/metno/titanlab/wiki/Output). 
+* `--config.files` The configurations files for the test. Rather flexible, could be one file or several files (e.g. one for each test). Note that all the input arguments in the configuration files can also be submitted as command line arguments.
+* `--fg.files` The configuration files for reading the background (or first-guess) data on regular grids. More info [here](https://github.com/metno/titanlab/wiki/how-to-use---fg.files.md). 
+
 
 References
 ----------
