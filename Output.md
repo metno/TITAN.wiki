@@ -1,6 +1,6 @@
 
 * `output_file`. Text file with data in colums separated by ";" (same number of rows as the sum of all input files)
-    * prid,lat,lon,elev,value,dqc,sct,rep
+    * prid,lat,lon,elev,value,dqc
 
 Customization
 -------------
